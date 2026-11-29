@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-11-29 13:28">
+<yml_catalog date="2026-11-29 22:43">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -1143,7 +1143,7 @@
         <name>Газова плита Rainberg RB-2233 2 конфорки Настільна для балона</name>
         <vendorCode>RB2233</vendorCode>
       </offer>
-      <offer id="2290703142" available="true">
+      <offer id="2290703142" available="false">
         <name>Газова плита таганок Rainberg RB-2230 на 1 конфорку в стилі High-tech</name>
         <vendorCode>RB2230</vendorCode>
       </offer>

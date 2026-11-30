@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-11-29 22:43">
+<yml_catalog date="2026-11-30 08:30">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -2391,7 +2391,7 @@
         <name>Електричний баштовий обігрівач, тепловентилятор білий, 2000 Вт, 3 режими обігріву</name>
         <vendorCode>2018903</vendorCode>
       </offer>
-      <offer id="G9133" available="true">
+      <offer id="G9133" available="false">
         <name>Портативний обігрівач від мережі, 500Вт, Настільний тепловентилятор / Електрообігрівач KRT-01</name>
         <vendorCode>G9133</vendorCode>
       </offer>
@@ -2891,7 +2891,7 @@
         <name>Комп'ютерний стіл Dash S12 / Ігровий комп'ютерний стіл 120×60×72,5 см</name>
         <vendorCode>M17917</vendorCode>
       </offer>
-      <offer id="M17917/1" available="true">
+      <offer id="M17917/1" available="false">
         <name>Білий Комп'ютерний стіл Dash S12 / Ігровий комп'ютерний стіл 120×60×72,5 см</name>
         <vendorCode>M17917/1</vendorCode>
       </offer>
@@ -2903,7 +2903,7 @@
         <name>Чорний Журнальний столик з полицею 40×60×52 см / Двоярусний стіл Dash JDL-F-01</name>
         <vendorCode>M17951/2</vendorCode>
       </offer>
-      <offer id="M17917/3" available="true">
+      <offer id="M17917/3" available="false">
         <name>Сірий Комп'ютерний стіл Dash S12 / Ігровий комп'ютерний стіл 120×60×72,5 см</name>
         <vendorCode>M17917/3</vendorCode>
       </offer>

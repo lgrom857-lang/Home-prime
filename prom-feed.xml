@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-11-30 08:30">
+<yml_catalog date="2026-11-30 11:48">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -215,7 +215,7 @@
         <name>Заглибний блендер 5в1 Zepline ZP-073 1500ВТ Чорний</name>
         <vendorCode>BLAZP073</vendorCode>
       </offer>
-      <offer id="1885794547" available="true">
+      <offer id="1885794547" available="false">
         <name>Потужний заглибний блендер подрібнювач 5в1 Zepline ZP-073 1500ВТ Білий</name>
         <vendorCode>WHI073</vendorCode>
       </offer>
@@ -375,7 +375,7 @@
         <name>Ручний відпарювач для одягу Bitek BT-1277G 200 мл 1600 Вт Парогенератор для прасування одягу Зелений</name>
         <vendorCode>BT1277G</vendorCode>
       </offer>
-      <offer id="2994902041" available="true">
+      <offer id="2994902041" available="false">
         <name>Ручний відпарювач 320 мл для прасування одягу Bitek BT-1285В 1600Вт Чорний</name>
         <vendorCode>BT1285В</vendorCode>
       </offer>
@@ -1747,7 +1747,7 @@
         <name>Фарборозпилювач електричний Electric Paint Sprayer Elite</name>
         <vendorCode>EPS50</vendorCode>
       </offer>
-      <offer id="3141986120" available="true">
+      <offer id="3141986120" available="false">
         <name>Швабра для підлоги, з відтискачем і мікрофіброю 42 см, M06, Сіра/Швабра плоска з віджиманням/ Металева швабра самоочисна</name>
         <vendorCode>LY1247</vendorCode>
       </offer>

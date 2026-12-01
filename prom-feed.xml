@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-01 02:13">
+<yml_catalog date="2026-12-01 22:43">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -539,7 +539,7 @@
         <name>Пилосос для листя 3000Вт Parkside (Німеччина), Апарат для прибирання листя, Електричний садовий пилосос, RFJ</name>
         <vendorCode>960415-D522</vendorCode>
       </offer>
-      <offer id="1694880633" available="true">
+      <offer id="1694880633" available="false">
         <name>Мультиварка Rainberg Rb-6207 З Фритюрницею, 12 Програм</name>
         <vendorCode>Rb6207</vendorCode>
       </offer>
@@ -723,7 +723,7 @@
         <name>Безщіткова акумуляторна електрична циркулярна пила, 2000 Вт 125 мм</name>
         <vendorCode>BRU125</vendorCode>
       </offer>
-      <offer id="3019534626" available="true">
+      <offer id="3019534626" available="false">
         <name>Домкрат гідравлічний 5 тонн для авто / Сталевий однократний домкрат / Пляшковий домкрат</name>
         <vendorCode>DOM3000</vendorCode>
       </offer>
@@ -1251,7 +1251,7 @@
         <name>Дитячий ігровий манеж/Манеж для дітей 130х65х100 см/Складаний дитячий манеж з баскетбольним кільцем Рожевий</name>
         <vendorCode>PinkG6812</vendorCode>
       </offer>
-      <offer id="3163826659" available="true">
+      <offer id="3163826659" available="false">
         <name>Радіокерована дрифт-машинка QY66-D7 AND H7, Червона/Год автомобіля й квадрокоптера для ігор/ Машинка на пульті керування</name>
         <vendorCode>QY66D7</vendorCode>
       </offer>
@@ -1447,7 +1447,7 @@
         <name>Дитяче м'яке крісло-сидіння з дугою "Червоний Міккі" X-636, ігровий центр для немовлят</name>
         <vendorCode>X636RDMICKEY</vendorCode>
       </offer>
-      <offer id="3011682259" available="true">
+      <offer id="3011682259" available="false">
         <name>Дитяче плюшеве крісло "Жовте Каченя" X-636, м'яке сидіння для малюків з іграшками</name>
         <vendorCode>X636YLDUCK</vendorCode>
       </offer>

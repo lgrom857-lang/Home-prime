@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-11-30 11:48">
+<yml_catalog date="2026-12-01 02:13">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -2607,7 +2607,7 @@
         <name>Краскопульт електричний, 800мл, 2,5 бар, Синій / Пульверизатор для фарби / Фарборозпилювач</name>
         <vendorCode>MW37</vendorCode>
       </offer>
-      <offer id="21233" available="true">
+      <offer id="21233" available="false">
         <name>Акумуляторний садовий секатор 24V + 2 акумулятори Сучкоріз / Акумуляторні садові ножиці Crafting tools</name>
         <vendorCode>21233</vendorCode>
       </offer>
@@ -2723,7 +2723,7 @@
         <name>Приліжковий кавовий столик Flower 40х30х60 см</name>
         <vendorCode>M17578</vendorCode>
       </offer>
-      <offer id="M17581" available="true">
+      <offer id="M17581" available="false">
         <name>Журнальний столик з регулюванням висоти та оборотом 360° з нахилом Темне-дерево</name>
         <vendorCode>M17581</vendorCode>
       </offer>
@@ -2747,7 +2747,7 @@
         <name>Мультифункціональний столик з конструктором та мольбертом 6в1 / Дитячий стіл для творчості 108 деталей</name>
         <vendorCode>24455205</vendorCode>
       </offer>
-      <offer id="5094791" available="true">
+      <offer id="5094791" available="false">
         <name>Дитячий туалетний столик з табуретом / Дитячий столик для макіяжу та ігор / Набір салон краси X-386</name>
         <vendorCode>5094791</vendorCode>
       </offer>
@@ -2883,7 +2883,7 @@
         <name>Чорний Журнальний столик Dash JDL-F-04 / Прямокутний столик з полицею 60×30×52 см</name>
         <vendorCode>M17950/2</vendorCode>
       </offer>
-      <offer id="M17952" available="true">
+      <offer id="M17952" available="false">
         <name>Журнальний столик 40х80х52 см / Прямокутний столик із полицею Dash JDL-F-02</name>
         <vendorCode>M17952</vendorCode>
       </offer>

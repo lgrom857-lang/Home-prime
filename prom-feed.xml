@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-01 22:43">
+<yml_catalog date="2026-12-02 21:40">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -1799,7 +1799,7 @@
         <name>Бездротовий портативний повітровід подвійного призначення з повітродувкою Machine for cleaning 2 акумулятори</name>
         <vendorCode>NNML22</vendorCode>
       </offer>
-      <offer id="2574022616" available="true">
+      <offer id="2574022616" available="false">
         <name>Вертикальний пилосос 2 в 1 з циклонним фільтром GOLDBERG GB-9902 5200 Вт Чорний</name>
         <vendorCode>GB9902</vendorCode>
       </offer>
@@ -1979,7 +1979,7 @@
         <name>Вентилятор Rainberg RB-1802 | Напольний вентилятор | Вентилятор для дома</name>
         <vendorCode>RB1802</vendorCode>
       </offer>
-      <offer id="2024155388" available="true">
+      <offer id="2024155388" available="false">
         <name>3D-Ручка 3Dpen З Lcd Екраном Повний Набір Пластик Рожевий</name>
         <vendorCode>PEPINK33</vendorCode>
       </offer>
@@ -2403,7 +2403,7 @@
         <name>Настінний кондиціонер-обігрівач Domotec MS-5963 White 2000Вт з пультом та сушаркою</name>
         <vendorCode>MS-5963</vendorCode>
       </offer>
-      <offer id="VEN-1367" available="true">
+      <offer id="VEN-1367" available="false">
         <name>Тепловентилятор обігрівач Portable Fan Heater HQ30-300BS</name>
         <vendorCode>VEN-1367</vendorCode>
       </offer>
@@ -2759,7 +2759,7 @@
         <name>Дитячий набір стіл і стілець Bambi, складаний столик 60×40 см, блакитний</name>
         <vendorCode>5094824/1</vendorCode>
       </offer>
-      <offer id="5094824/2" available="true">
+      <offer id="5094824/2" available="false">
         <name>Дитячий набір стіл і стілець Bambi, складаний столик 60×40 см, рожевий</name>
         <vendorCode>5094824/2</vendorCode>
       </offer>

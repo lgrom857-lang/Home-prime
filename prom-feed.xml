@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-04 01:09">
+<yml_catalog date="2026-12-04 13:55">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -1399,7 +1399,7 @@
         <name>Дитяча машина-толокар S-628 "Retro Style" з LED-підсвічуванням, музичним кермом та багажником (Бежевий)</name>
         <vendorCode>S628</vendorCode>
       </offer>
-      <offer id="2906035346" available="false">
+      <offer id="2906035346" available="true">
         <name>Ігровий автомат з іграшками Ведмедик, акумуляторний, USB-зарядка, 5 іграшок і 5 монет</name>
         <vendorCode>US9316</vendorCode>
       </offer>

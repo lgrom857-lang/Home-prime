@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-04 13:55">
+<yml_catalog date="2026-12-04 23:17">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -2207,7 +2207,7 @@
         <name>Перетворювач AC/DC KC-500D 500W+lcd, Інвертор у машину</name>
         <vendorCode>sp3738</vendorCode>
       </offer>
-      <offer id="sp4138" available="true">
+      <offer id="sp4138" available="false">
         <name>Автомобильный инвертор 1500 Вт, 12–220 В, 2×USB, чистый синус / Инвертор для котла и техники</name>
         <vendorCode>sp4138</vendorCode>
       </offer>
@@ -2875,7 +2875,7 @@
         <name>Журнальний столик Dash JDL-F-04 / Прямокутний столик з полицею 60×30×52 см</name>
         <vendorCode>M17950</vendorCode>
       </offer>
-      <offer id="M17950/1" available="true">
+      <offer id="M17950/1" available="false">
         <name>Білий Журнальний столик Dash JDL-F-04 / Прямокутний столик з полицею 60×30×52 см</name>
         <vendorCode>M17950/1</vendorCode>
       </offer>

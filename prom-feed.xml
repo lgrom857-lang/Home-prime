@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-02 21:40">
+<yml_catalog date="2026-12-04 01:09">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -15,7 +15,7 @@
         <name>Господарський пилосос Karcher WD 3 V-17/4/20 1000 Вт, 17 л, для сухого та вологого прибирання, з функцією видування</name>
         <vendorCode>951472-X508</vendorCode>
       </offer>
-      <offer id="3804112196" available="true">
+      <offer id="3804112196" available="false">
         <name>Стильний пилосос з фільтром нера 2400Вт/ 35л AL-FA (Польща), Промислові пилососи для електроінструменту, RFJ</name>
         <vendorCode>951473-K643</vendorCode>
       </offer>
@@ -967,7 +967,7 @@
         <name>Вафельниця 7в1 2200 Вт Zepline ZP-811 Мультимейкер зі знімними пластинами</name>
         <vendorCode>ZP811</vendorCode>
       </offer>
-      <offer id="2392918587" available="false">
+      <offer id="2392918587" available="true">
         <name>Електрична машина для сніданку 3в1 на 2800 Вт Настільна піч кавоварка сковорода SILVER CREST SC-206</name>
         <vendorCode>NSC206</vendorCode>
       </offer>
@@ -1399,7 +1399,7 @@
         <name>Дитяча машина-толокар S-628 "Retro Style" з LED-підсвічуванням, музичним кермом та багажником (Бежевий)</name>
         <vendorCode>S628</vendorCode>
       </offer>
-      <offer id="2906035346" available="true">
+      <offer id="2906035346" available="false">
         <name>Ігровий автомат з іграшками Ведмедик, акумуляторний, USB-зарядка, 5 іграшок і 5 монет</name>
         <vendorCode>US9316</vendorCode>
       </offer>
@@ -1991,7 +1991,7 @@
         <name>Квадратна скринька для прикрас Колір: Чорний</name>
         <vendorCode>BLACK100</vendorCode>
       </offer>
-      <offer id="2030883199" available="true">
+      <offer id="2030883199" available="false">
         <name>Електронний сейф-копилка Number Banc "Банкомат" дитячий подарунок із кодовим замком Чорний</name>
         <vendorCode>NBL4624</vendorCode>
       </offer>
@@ -2199,7 +2199,7 @@
         <name>Автомобільний перетворювач напруги інвертор 4000W 12V UN-3060</name>
         <vendorCode>201НФ008183</vendorCode>
       </offer>
-      <offer id="sp8444" available="false">
+      <offer id="sp8444" available="true">
         <name>Перетворювач AC/DC UPS 1800W UPS+CHARGE</name>
         <vendorCode>sp8444</vendorCode>
       </offer>
@@ -2415,7 +2415,7 @@
         <name>Обігрівач настінний кондиціонер SOKANY SK-18035 2000 Вт з пультом та сушаркою</name>
         <vendorCode>SK-18035</vendorCode>
       </offer>
-      <offer id="Heater" available="true">
+      <offer id="Heater" available="false">
         <name>Тепловентилятор керамічний дистанційним керуванням 2000W</name>
         <vendorCode>Heater</vendorCode>
       </offer>
@@ -2539,7 +2539,7 @@
         <name>Дитячий боксерський набір на стійці (груша підлогова з рукавичками для дітей)</name>
         <vendorCode>VEN0345</vendorCode>
       </offer>
-      <offer id="Т9642" available="false">
+      <offer id="Т9642" available="true">
         <name>Велотренажер для реабілітації рук та ніг Malatec 9642 / Базовий реабілітаційний велосипед 2в1</name>
         <vendorCode>Т9642</vendorCode>
       </offer>

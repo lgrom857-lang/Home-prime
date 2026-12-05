@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-05 07:52">
+<yml_catalog date="2026-12-05 17:17">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -343,7 +343,7 @@
         <name>Ручний вертикальний відпарювач для одягу з насадкою на 1500 Вт RAF R.1278W Білий</name>
         <vendorCode>RAFR1278W</vendorCode>
       </offer>
-      <offer id="2960724028" available="true">
+      <offer id="2960724028" available="false">
         <name>Ручний відпарювач для вертикального відпарювання та прасування RAF R.1284 1700W</name>
         <vendorCode>RAFR1284</vendorCode>
       </offer>
@@ -627,7 +627,7 @@
         <name>М'ясорубка електрична Rainberg RB-673 із соковичавницею і шатківницею 9 насадок 3000W з реверсом</name>
         <vendorCode>RB673</vendorCode>
       </offer>
-      <offer id="1886521045" available="true">
+      <offer id="1886521045" available="false">
         <name>Набір скетч-маркерів 168 шт. для малювання двосторонніх Touch  ⁇  Спиртові маркери для скетчингу</name>
         <vendorCode>Mar168</vendorCode>
       </offer>
@@ -987,7 +987,7 @@
         <name>Електрична кексниця RAF R.2510, 1400 Вт, на 8 порцій/форма для випікання Cake Maker</name>
         <vendorCode>RAF2510</vendorCode>
       </offer>
-      <offer id="2389257198" available="true">
+      <offer id="2389257198" available="false">
         <name>Локшина-Равіольниця-Тестораскатка 3в1 з неіржавкої сталі</name>
         <vendorCode>LAP31</vendorCode>
       </offer>
@@ -1239,7 +1239,7 @@
         <name>Дитячий ігровий манеж складаний 120×100×55 см, безпечний манеж для дітей, сірий X-778</name>
         <vendorCode>4943</vendorCode>
       </offer>
-      <offer id="3175125294" available="true">
+      <offer id="3175125294" available="false">
         <name>Мішень Настінна Боксерська З Bluetooth Музичний Тренажер Для Боксу З Підсвіткою 6 Зон</name>
         <vendorCode>6085</vendorCode>
       </offer>
@@ -1427,7 +1427,7 @@
         <name>Дитячий набір для купання PopyPapa Baby 5-в-1 |  Складана дитяча ванночка зі стійкою | Сидіння для купання новонароджених</name>
         <vendorCode>X652</vendorCode>
       </offer>
-      <offer id="3011125822" available="true">
+      <offer id="3011125822" available="false">
         <name>Туалетний столик для дівчинки з дзеркалом і світлом + стільчик, 75х60х32.5 см, X-386, Рожевий/Ігровий набір для дівчинки</name>
         <vendorCode>X386</vendorCode>
       </offer>
@@ -1495,7 +1495,7 @@
         <name>М'яке крісло-сидіння "Персикова Сова" X-636, дитячий диванчик для відпочинку</name>
         <vendorCode>X636PHOWL</vendorCode>
       </offer>
-      <offer id="3011682715" available="true">
+      <offer id="3011682715" available="false">
         <name>Плюшеве крісло-сидіння для дитини "Блакитний Зайчик" X-636, м'який диван з дугою</name>
         <vendorCode>X636BLBUNNY</vendorCode>
       </offer>
@@ -1511,15 +1511,15 @@
         <name>Столик складаний і стілець Bambi 60х40 см Дитячий столик зі стільчиком — підходить для письма, читання, занять творчістю або гри X</name>
         <vendorCode>X398</vendorCode>
       </offer>
-      <offer id="3010658203" available="true">
+      <offer id="3010658203" available="false">
         <name>Дитячий складний набір меблів Bambi (столик та стільчик) 60х40 см, рожевий, з регулюванням висоти X-399</name>
         <vendorCode>X399</vendorCode>
       </offer>
-      <offer id="3011682863" available="true">
+      <offer id="3011682863" available="false">
         <name>Дитяче м'яке крісло-сидіння "Рожевий Зайчик" X-636, плюшевий пуф для дівчинки</name>
         <vendorCode>X636PK</vendorCode>
       </offer>
-      <offer id="3011682917" available="true">
+      <offer id="3011682917" available="false">
         <name>М'яке крісло-сидіння для дитини "Зелене Жабеня" X-636, плюшевий пуф з дугою</name>
         <vendorCode>X636GNFROG</vendorCode>
       </offer>
@@ -1879,7 +1879,7 @@
         <name>Настінний годинник 6669R/ Електронний LED-годинник/RGB годинник з пультом</name>
         <vendorCode>6669R</vendorCode>
       </offer>
-      <offer id="3151726702" available="true">
+      <offer id="3151726702" available="false">
         <name>Селфі-штатив Q13 з LED-підсвіткою/Тропод з AI-автовідстеженням обличчя/Смарт штатив для телефона до 180 см</name>
         <vendorCode>Q13</vendorCode>
       </offer>
@@ -1943,7 +1943,7 @@
         <name>Поворотна вологозахисна 4G камера 4 лінзи/Поворотна камера V380 PRO</name>
         <vendorCode>G0605</vendorCode>
       </offer>
-      <offer id="3151144919" available="true">
+      <offer id="3151144919" available="false">
         <name>Штатив трипод Q625 з AI-автовідстеженням обличчя, поворот 360 °</name>
         <vendorCode>Q625</vendorCode>
       </offer>

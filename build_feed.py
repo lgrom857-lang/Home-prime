@@ -23,7 +23,7 @@ WHITELIST = os.path.join(BASE, "whitelist_prom.csv")
 REPORT = os.path.join(BASE, "sync-report.csv")
 API_BASE = "https://my.prom.ua/api/v1"
 # Explicitly approved existing Prom cards with no external_id; never put them in import YML.
-API_STOCK_FALLBACK_PROM_IDS = {"3145947195"}  # ZP109A: existing Prom card has no external_id; update presence by verified internal ID only.
+API_STOCK_FALLBACK_PROM_IDS = {"3145947195", "3147005439"}  # ZP109A and ZP00235: existing Prom cards have no external_id; update presence by verified internal ID only.
 
 def norm(v):
     return re.sub(r"[^A-ZА-ЯІЇЄҐ0-9]", "", (v or "").strip().upper())

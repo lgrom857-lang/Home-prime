@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-06 13:34">
+<yml_catalog date="2026-12-06 17:09">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -1399,7 +1399,7 @@
         <name>Дитяча машина-толокар S-628 "Retro Style" з LED-підсвічуванням, музичним кермом та багажником (Бежевий)</name>
         <vendorCode>S628</vendorCode>
       </offer>
-      <offer id="2906035346" available="true">
+      <offer id="2906035346" available="false">
         <name>Ігровий автомат з іграшками Ведмедик, акумуляторний, USB-зарядка, 5 іграшок і 5 монет</name>
         <vendorCode>US9316</vendorCode>
       </offer>
@@ -1491,7 +1491,7 @@
         <name>Дитячий набір брязкалець + м'яка іграшка X-653 / Подарунковий набір дитячих брязкалець 8 шт.</name>
         <vendorCode>Х653</vendorCode>
       </offer>
-      <offer id="3011682539" available="true">
+      <offer id="3011682539" available="false">
         <name>М'яке крісло-сидіння "Персикова Сова" X-636, дитячий диванчик для відпочинку</name>
         <vendorCode>X636PHOWL</vendorCode>
       </offer>

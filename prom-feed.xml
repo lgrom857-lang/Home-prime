@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-06 17:09">
+<yml_catalog date="2026-12-06 22:49">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -2187,6 +2187,10 @@
         <name>Акумуляторна зарядка Battery Charger 10A MA-1210A</name>
         <vendorCode>sp326545</vendorCode>
       </offer>
+      <offer id="565567754000" available="true">
+        <name>Перетворювач напруги Power Inverter 4000W з 12V на 220</name>
+        <vendorCode>565567754000</vendorCode>
+      </offer>
       <offer id="Wx1438" available="true">
         <name>Портативна електоростанція WX1438, 650W (171 000 мАг), USB, Type-C, DC, 2 розетки, ліхтар</name>
         <vendorCode>Wx1438</vendorCode>
@@ -2194,6 +2198,10 @@
       <offer id="KC1000D" available="false">
         <name>Автомобільний перетворювач напруги 12V-220V 1000W</name>
         <vendorCode>KC1000D</vendorCode>
+      </offer>
+      <offer id="201НФ08182" available="true">
+        <name>Перетворювач напруги UN-3059 12/220 3000W (work 1200W)</name>
+        <vendorCode>201НФ08182</vendorCode>
       </offer>
       <offer id="201НФ008183" available="true">
         <name>Автомобільний перетворювач напруги інвертор 4000W 12V UN-3060</name>
@@ -2210,6 +2218,10 @@
       <offer id="sp4138" available="false">
         <name>Автомобильный инвертор 1500 Вт, 12–220 В, 2×USB, чистый синус / Инвертор для котла и техники</name>
         <vendorCode>sp4138</vendorCode>
+      </offer>
+      <offer id="sp4139" available="true">
+        <name>Перетворювач напруги 12V-220V UKC 1000 Вт з чистою синусоїдою, дисплей USB</name>
+        <vendorCode>sp4139</vendorCode>
       </offer>
       <offer id="G6349" available="true">
         <name>Зварювальний апарат інверторного типу Vollyx VOL-MIG-350A</name>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-05 17:17">
+<yml_catalog date="2026-12-06 01:43">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -2647,7 +2647,7 @@
         <name>Кемпінговий газовий балон Турист на 8 л з пальником</name>
         <vendorCode>506666</vendorCode>
       </offer>
-      <offer id="54011254411" available="true">
+      <offer id="54011254411" available="false">
         <name>Стіл для ноутбука та планшета M&amp;T Displays складний 60х40х28 матовий під дерево</name>
         <vendorCode>54011254411</vendorCode>
       </offer>
@@ -2655,7 +2655,7 @@
         <name>Столик трансформер для ноутбука Laptop Table T8</name>
         <vendorCode>pr2541387</vendorCode>
       </offer>
-      <offer id="10484" available="true">
+      <offer id="10484" available="false">
         <name>Дитячий стіл проектор для малювання з підсвічуванням Projector Painting РОЖОВИЙ</name>
         <vendorCode>10484</vendorCode>
       </offer>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-06 22:49">
+<yml_catalog date="2026-12-07 08:20">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -2195,10 +2195,6 @@
         <name>Портативна електоростанція WX1438, 650W (171 000 мАг), USB, Type-C, DC, 2 розетки, ліхтар</name>
         <vendorCode>Wx1438</vendorCode>
       </offer>
-      <offer id="KC1000D" available="false">
-        <name>Автомобільний перетворювач напруги 12V-220V 1000W</name>
-        <vendorCode>KC1000D</vendorCode>
-      </offer>
       <offer id="201НФ08182" available="true">
         <name>Перетворювач напруги UN-3059 12/220 3000W (work 1200W)</name>
         <vendorCode>201НФ08182</vendorCode>
@@ -2211,14 +2207,6 @@
         <name>Перетворювач AC/DC UPS 1800W UPS+CHARGE</name>
         <vendorCode>sp8444</vendorCode>
       </offer>
-      <offer id="sp3738" available="false">
-        <name>Перетворювач AC/DC KC-500D 500W+lcd, Інвертор у машину</name>
-        <vendorCode>sp3738</vendorCode>
-      </offer>
-      <offer id="sp4138" available="false">
-        <name>Автомобильный инвертор 1500 Вт, 12–220 В, 2×USB, чистый синус / Инвертор для котла и техники</name>
-        <vendorCode>sp4138</vendorCode>
-      </offer>
       <offer id="sp4139" available="true">
         <name>Перетворювач напруги 12V-220V UKC 1000 Вт з чистою синусоїдою, дисплей USB</name>
         <vendorCode>sp4139</vendorCode>
@@ -2226,26 +2214,6 @@
       <offer id="G6349" available="true">
         <name>Зварювальний апарат інверторного типу Vollyx VOL-MIG-350A</name>
         <vendorCode>G6349</vendorCode>
-      </offer>
-      <offer id="sp10529" available="false">
-        <name>Автомобільний інвертор Жовтий / Перетворювач напруги з 12-220V, 500Вт, 2хUSB</name>
-        <vendorCode>sp10529</vendorCode>
-      </offer>
-      <offer id="sp10530" available="false">
-        <name>Перетворювач автомобільний інвертор UKC AC/DC UPS 1300 Вт</name>
-        <vendorCode>sp10530</vendorCode>
-      </offer>
-      <offer id="sp10531" available="false">
-        <name>Автомобільний інвертор Жовтий / Перетворювач напруги з 12-220V, 1500Вт, 2хUSB</name>
-        <vendorCode>sp10531</vendorCode>
-      </offer>
-      <offer id="sp10532" available="false">
-        <name>Автомобільний інвертор Жовтий / Перетворювач напруги з 12-220V, 2000Вт, 2хUSB</name>
-        <vendorCode>sp10532</vendorCode>
-      </offer>
-      <offer id="sp2711" available="false">
-        <name>Перетворювач AC/DC SSK 2000W 24V / Інвертор автомобільний 24В</name>
-        <vendorCode>sp2711</vendorCode>
       </offer>
       <offer id="flSK-10008" available="true">
         <name>Мультипіч аерофритюрниця SOKANY SK-10008 10 л (2х5 л) 2400 Вт</name>
@@ -2679,7 +2647,7 @@
         <name>Блакитний Дитячий стіл проектор для малювання з підсвічуванням Projector Painting 24 Деталі</name>
         <vendorCode>50900000002/2</vendorCode>
       </offer>
-      <offer id="50900000002/3" available="true">
+      <offer id="50900000002/3" available="false">
         <name>Жовтий Дитячий стіл проектор для малювання з підсвічуванням Projector Painting 24 Деталі</name>
         <vendorCode>50900000002/3</vendorCode>
       </offer>

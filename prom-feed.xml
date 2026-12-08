@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-08 15:33">
+<yml_catalog date="2026-12-08 20:46">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -2882,6 +2882,70 @@
       <offer id="M17917/3" available="false">
         <name>Сірий Комп'ютерний стіл Dash S12 / Ігровий комп'ютерний стіл 120×60×72,5 см</name>
         <vendorCode>M17917/3</vendorCode>
+      </offer>
+      <offer id="Jam3091" available="true">
+        <name>Підвісна електросушарка для одягу Portable Drying Machine SH-005 з чохлом  / Портативна сушарка для білизни з таймером</name>
+        <vendorCode>Jam3091</vendorCode>
+      </offer>
+      <offer id="24433864" available="true">
+        <name>Портативна сушарка для одягу 200 Вт із сушильним мішком / Підвісна електросушарка для одягу PTC-нагрів 360°</name>
+        <vendorCode>24433864</vendorCode>
+      </offer>
+      <offer id="Jam4602" available="true">
+        <name>Портативна розумна сушарка для білизни KPL KLE-118 з пультом дистанційного керування</name>
+        <vendorCode>Jam4602</vendorCode>
+      </offer>
+      <offer id="2053941" available="true">
+        <name>Вертикальна електросушарка для одягу з гарячим повітрям dryer AND XL-1187 / Побутова електрична сушарка для білизни з чохлом та</name>
+        <vendorCode>2053941</vendorCode>
+      </offer>
+      <offer id="24438505" available="true">
+        <name>Складна портативна сушарка для одягу / Портативна сушарка з функцією стерилізації / Складна електрична сушарка UV</name>
+        <vendorCode>24438505</vendorCode>
+      </offer>
+      <offer id="KC2000D" available="true">
+        <name>Перетворювач інвертора OLSACE 2000W 12-220V Power Inverter Автомобільний перетворювач</name>
+        <vendorCode>KC2000D</vendorCode>
+      </offer>
+      <offer id="sp10483" available="true">
+        <name>Перетворювач AC/DC 2600W AX Sine з чистим синусом / Перетворювач напруги з чистим синусом, дисплеєм та виходами: 3 x USB, 1 x</name>
+        <vendorCode>sp10483</vendorCode>
+      </offer>
+      <offer id="M15399" available="true">
+        <name>Перетворювач напруги Daikens 10000W / Інвертор із чистою синусоїдою 12В–220В</name>
+        <vendorCode>M15399</vendorCode>
+      </offer>
+      <offer id="224J24-2000w" available="true">
+        <name>Перетворювач напруги Jarrett Power Inverter 24V-220V 2000W / Інвертор JARN-2000W для вантажівок та резервного живлення</name>
+        <vendorCode>224J24-2000w</vendorCode>
+      </offer>
+      <offer id="24470019" available="true">
+        <name>Автомобільний інвертор Himastar Solar Power USB 1000W / Перетворювач напруги з 12В на 220В USB</name>
+        <vendorCode>24470019</vendorCode>
+      </offer>
+      <offer id="VEN-2055" available="true">
+        <name>Портативний автомобільний інвертор 600 Вт 12–220 В / Перетворювач із цифровим дисплеєм, USB-A QC та USB-C PD</name>
+        <vendorCode>VEN-2055</vendorCode>
+      </offer>
+      <offer id="VEN-2056" available="true">
+        <name>Портативний автомобільний інвертор 1000 Вт 12–220 В / Перетворювач із цифровим дисплеєм USB-A QC та USB-C PD</name>
+        <vendorCode>VEN-2056</vendorCode>
+      </offer>
+      <offer id="2051838" available="true">
+        <name>Перетворювач POWER INVERTER 2000W / Інвертор автомобільний 12V</name>
+        <vendorCode>2051838</vendorCode>
+      </offer>
+      <offer id="2053516" available="true">
+        <name>Перетворювач POWER INVERTER 3000W / Інвертор автомобільний 12V</name>
+        <vendorCode>2053516</vendorCode>
+      </offer>
+      <offer id="sp4820" available="true">
+        <name>Перетворювач AC/DC AR 2500W 24V / Автомобільний інвертор / Перетворювач напруги апроксимована (модифікована) синусоїда</name>
+        <vendorCode>sp4820</vendorCode>
+      </offer>
+      <offer id="sp6852" available="true">
+        <name>Перетворювач AC/DC 2000W 12V SSK Gold / Автомобільний інвертор + USB / Перетворювач напруги апроксимована (модифікована) синусоїда</name>
+        <vendorCode>sp6852</vendorCode>
       </offer>
     </offers>
   </shop>

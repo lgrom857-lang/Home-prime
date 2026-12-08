@@ -5,6 +5,7 @@ on:
     paths:
       - 'build_feed.py'
       - '.github/workflows/update.yml'
+      - 'whitelist_prom.csv'
   workflow_dispatch:
   schedule:
     - cron: "17 */4 * * *"

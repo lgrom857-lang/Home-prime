@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-07 08:20">
+<yml_catalog date="2026-12-08 02:05">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -2395,7 +2395,7 @@
         <name>Обігрівач настінний кондиціонер SOKANY SK-18035 2000 Вт з пультом та сушаркою</name>
         <vendorCode>SK-18035</vendorCode>
       </offer>
-      <offer id="Heater" available="false">
+      <offer id="Heater" available="true">
         <name>Тепловентилятор керамічний дистанційним керуванням 2000W</name>
         <vendorCode>Heater</vendorCode>
       </offer>
@@ -2515,7 +2515,7 @@
         <name>Лазерний рівень нівелір для стяжки підлоги HILDA 4D 16 ліній 360 ° градусів самовирівнюється Зелений промінь + пульт + акумулятор</name>
         <vendorCode>М16213</vendorCode>
       </offer>
-      <offer id="VEN0345" available="false">
+      <offer id="VEN0345" available="true">
         <name>Дитячий боксерський набір на стійці (груша підлогова з рукавичками для дітей)</name>
         <vendorCode>VEN0345</vendorCode>
       </offer>
@@ -2615,7 +2615,7 @@
         <name>Портативний зарядний пристрій Konfulon A21S Power Bank 40000 mAh 4×USB-A 15W з LED-дисплеєм</name>
         <vendorCode>PahA21S</vendorCode>
       </offer>
-      <offer id="P101K" available="false">
+      <offer id="P101K" available="true">
         <name>Повербанк AWEI P101K 100000 мА·год, швидка зарядка 22,5 Вт, LED-дисплей, USB-A, Type-C, Micro-USB, зовнішній акумулятор</name>
         <vendorCode>P101K</vendorCode>
       </offer>
@@ -2626,10 +2626,6 @@
       <offer id="14569" available="true">
         <name>Кемпінговий газовий балон Турист на 8 л з пальником</name>
         <vendorCode>506666</vendorCode>
-      </offer>
-      <offer id="54011254411" available="false">
-        <name>Стіл для ноутбука та планшета M&amp;T Displays складний 60х40х28 матовий під дерево</name>
-        <vendorCode>54011254411</vendorCode>
       </offer>
       <offer id="pr2541387" available="true">
         <name>Столик трансформер для ноутбука Laptop Table T8</name>
@@ -2859,7 +2855,7 @@
         <name>Білий Журнальний столик Dash JDL-F-04 / Прямокутний столик з полицею 60×30×52 см</name>
         <vendorCode>M17950/1</vendorCode>
       </offer>
-      <offer id="M17950/2" available="true">
+      <offer id="M17950/2" available="false">
         <name>Чорний Журнальний столик Dash JDL-F-04 / Прямокутний столик з полицею 60×30×52 см</name>
         <vendorCode>M17950/2</vendorCode>
       </offer>

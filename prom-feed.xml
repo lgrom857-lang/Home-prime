@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-09 01:54">
+<yml_catalog date="2026-12-09 17:57">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -2275,7 +2275,7 @@
         <name>Аерофритюрниця DOMOTEC MS-3224 4500 Вт 12 л з LED-дисплеєм та 2 ТЕНами</name>
         <vendorCode>sp10326</vendorCode>
       </offer>
-      <offer id="ZP-00343" available="true">
+      <offer id="ZP-00343" available="false">
         <name>Аерофритюрниця Zepline ZP-00343 13 л 4200 Вт з грилем, сенсорним керуванням та 12 програмами</name>
         <vendorCode>ZP-00343</vendorCode>
       </offer>

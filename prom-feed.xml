@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-08 20:46">
+<yml_catalog date="2026-12-09 01:54">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -2299,7 +2299,7 @@
         <name>Аерофритюрниця Sokany SK-10066 9,5 л 2400 Вт — фритюрниця без олії, аерогриль</name>
         <vendorCode>SK-10066</vendorCode>
       </offer>
-      <offer id="SK-10095" available="true">
+      <offer id="SK-10095" available="false">
         <name>Аерофритюрниця Sokany SK-10066 2400 Вт, 9,5 л, з цифровим дисплеєм</name>
         <vendorCode>SK-10095</vendorCode>
       </offer>

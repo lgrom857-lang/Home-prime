@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-09 17:57">
+<yml_catalog date="2026-12-10 08:52">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -2603,7 +2603,7 @@
         <name>Автомобільний відеореєстратор Full HD 1080P на 3 камери з нічною зйомкою та G-сенсором</name>
         <vendorCode>2053542</vendorCode>
       </offer>
-      <offer id="2055883" available="true">
+      <offer id="2055883" available="false">
         <name>Автомобільний відеореєстратор на 3 камери Full HD 1080p з дисплеєм, поворотними об’єктивами та підтримкою 4-канального запису</name>
         <vendorCode>2055883</vendorCode>
       </offer>
@@ -2759,7 +2759,7 @@
         <name>Стіл складаний туристичний 116х58х43см Коричневий / Стіл для пікніка, кемпінгу з чохлом</name>
         <vendorCode>G10216</vendorCode>
       </offer>
-      <offer id="VEN-155/2" available="true">
+      <offer id="VEN-155/2" available="false">
         <name>Чорний Стіл складний 120x55x50 см у чохлі / Туристичний розкладний компактний стіл</name>
         <vendorCode>VEN-155/2</vendorCode>
       </offer>
@@ -2875,7 +2875,7 @@
         <name>Журнальний столик з полицею 40×60×52 см / Двоярусний стіл Dash JDL-F-01</name>
         <vendorCode>M17951</vendorCode>
       </offer>
-      <offer id="M17951/2" available="true">
+      <offer id="M17951/2" available="false">
         <name>Чорний Журнальний столик з полицею 40×60×52 см / Двоярусний стіл Dash JDL-F-01</name>
         <vendorCode>M17951/2</vendorCode>
       </offer>

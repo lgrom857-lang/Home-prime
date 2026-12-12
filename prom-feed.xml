@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-10 08:52">
+<yml_catalog date="2026-12-12 01:34">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -1939,7 +1939,7 @@
         <name>Смарт-проектор M300 MAX Android 11 HD 720P Wi-Fi Bluetooth з поворотним кріпленням</name>
         <vendorCode>HA195</vendorCode>
       </offer>
-      <offer id="3169209196" available="true">
+      <offer id="3169209196" available="false">
         <name>Поворотна вологозахисна 4G камера 4 лінзи/Поворотна камера V380 PRO</name>
         <vendorCode>G0605</vendorCode>
       </offer>
@@ -2863,7 +2863,7 @@
         <name>Журнальний столик 40х80х52 см / Прямокутний столик із полицею Dash JDL-F-02</name>
         <vendorCode>M17952</vendorCode>
       </offer>
-      <offer id="M17917" available="true">
+      <offer id="M17917" available="false">
         <name>Комп'ютерний стіл Dash S12 / Ігровий комп'ютерний стіл 120×60×72,5 см</name>
         <vendorCode>M17917</vendorCode>
       </offer>
@@ -2931,7 +2931,7 @@
         <name>Портативний автомобільний інвертор 1000 Вт 12–220 В / Перетворювач із цифровим дисплеєм USB-A QC та USB-C PD</name>
         <vendorCode>VEN-2056</vendorCode>
       </offer>
-      <offer id="2051838" available="true">
+      <offer id="2051838" available="false">
         <name>Перетворювач POWER INVERTER 2000W / Інвертор автомобільний 12V</name>
         <vendorCode>2051838</vendorCode>
       </offer>

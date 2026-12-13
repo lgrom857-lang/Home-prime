@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-12 19:43">
+<yml_catalog date="2026-12-13 08:38">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -2823,7 +2823,7 @@
         <name>Комп'ютерний столик на коліщатках / Приліжковий стіл з регульованою висотою 60x40см / Приставний столик з 1 полицею Чорний</name>
         <vendorCode>M17807/3</vendorCode>
       </offer>
-      <offer id="50900000002/4" available="true">
+      <offer id="50900000002/4" available="false">
         <name>Дитячий стіл проектор для малювання з підсвічуванням Projector Painting 24 Деталі Рожевий Жираф</name>
         <vendorCode>50900000002/4</vendorCode>
       </offer>

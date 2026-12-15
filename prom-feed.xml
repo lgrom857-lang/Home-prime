@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-14 20:58">
+<yml_catalog date="2026-12-15 19:35">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -935,7 +935,7 @@
         <name>Кавомашина автоматична Zepline ZP-6807 1500 Вт з кавомолкою та капучинатором 20 Бар</name>
         <vendorCode>ZP6807</vendorCode>
       </offer>
-      <offer id="3053838412" available="true">
+      <offer id="3053838412" available="false">
         <name>Кавомашина з подвійним заварюванням, кавомолкою та капучинатором RAF 0204</name>
         <vendorCode>RAF0204</vendorCode>
       </offer>
@@ -1075,7 +1075,7 @@
         <name>Вафельниця електрична кругла апарат для пончиків Rainberg RB-2275 3в1 1800 Вт</name>
         <vendorCode>RB2275</vendorCode>
       </offer>
-      <offer id="2900914084" available="true">
+      <offer id="2900914084" available="false">
         <name>Тостер Sokany HJT-008S на 2 скибочки, 800 Вт/Мелетостер для хліба/Електричний тостер подвійний</name>
         <vendorCode>HJT008S</vendorCode>
       </offer>
@@ -2687,7 +2687,7 @@
         <name>Столик інтер'єрний для дому, для ноутбука AND-1928</name>
         <vendorCode>2054921</vendorCode>
       </offer>
-      <offer id="5094625" available="true">
+      <offer id="5094625" available="false">
         <name>Регульована парта дитяча зі стільчиком та підставкою | Стіл письмовий регульований</name>
         <vendorCode>5094625</vendorCode>
       </offer>

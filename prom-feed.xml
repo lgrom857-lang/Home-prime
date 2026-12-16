@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-16 09:14">
+<yml_catalog date="2026-12-16 21:08">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -599,7 +599,7 @@
         <name>Електромеханічна швейна машинка Rainberg RB-110 4.8 Вт</name>
         <vendorCode>NRB110</vendorCode>
       </offer>
-      <offer id="1810832694" available="true">
+      <offer id="1810832694" available="false">
         <name>Чайник із гранітним покриттям 3.5 л HR704-5СІР</name>
         <vendorCode>HR704</vendorCode>
       </offer>
@@ -1763,7 +1763,7 @@
         <name>Стілець-шезлонг складаний/ Крісло для відпочинку на природі/Сстал для риболовлі з чохлом</name>
         <vendorCode>RD3503</vendorCode>
       </offer>
-      <offer id="3159750264" available="true">
+      <offer id="3159750264" available="false">
         <name>Приліжковий столик із регульованою висотою 60х40 см, G-60, Чорний/Приставний стіл/ Журнальний столик на коліщатках</name>
         <vendorCode>G60</vendorCode>
       </offer>
@@ -1983,7 +1983,7 @@
         <name>3D-Ручка 3Dpen З Lcd Екраном Повний Набір Пластик Рожевий</name>
         <vendorCode>PEPINK33</vendorCode>
       </offer>
-      <offer id="2024160000" available="true">
+      <offer id="2024160000" available="false">
         <name>3d-ручка для дитячої творчості 3Dpen З Lcd Екраном Повний Набір Пластик Жовтий</name>
         <vendorCode>PENYELO33</vendorCode>
       </offer>

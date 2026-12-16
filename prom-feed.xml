@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-15 19:35">
+<yml_catalog date="2026-12-16 09:14">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -2395,7 +2395,7 @@
         <name>Обігрівач настінний кондиціонер SOKANY SK-18035 2000 Вт з пультом та сушаркою</name>
         <vendorCode>SK-18035</vendorCode>
       </offer>
-      <offer id="Heater" available="true">
+      <offer id="Heater" available="false">
         <name>Тепловентилятор керамічний дистанційним керуванням 2000W</name>
         <vendorCode>Heater</vendorCode>
       </offer>

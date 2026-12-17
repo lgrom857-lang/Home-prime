@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-17 05:57">
+<yml_catalog date="2026-12-17 15:08">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -659,7 +659,7 @@
         <name>Акумуляторна мінімізова Electric chain saw 8 дюймів + 2 акумулятори 48V Мініпила садова</name>
         <vendorCode>SP488</vendorCode>
       </offer>
-      <offer id="3177790819" available="true">
+      <offer id="3177790819" available="false">
         <name>Пускозарядний пристрій 965A 4в1 з компресором 150 PSI Jump Starter 12 В, Power Bank, LED ліхтар</name>
         <vendorCode>965A</vendorCode>
       </offer>
@@ -859,7 +859,7 @@
         <name>Електричний міксер на 6 швидкостей і комплектом насадок RAF R.6606 1400W</name>
         <vendorCode>RAFR6606</vendorCode>
       </offer>
-      <offer id="3001340091" available="true">
+      <offer id="3001340091" available="false">
         <name>Багатофункціональний прес-гриль 3в1 Zepline ZP-810 3500W</name>
         <vendorCode>ZP810</vendorCode>
       </offer>
@@ -923,7 +923,7 @@
         <name>Електричний ручний міксер з регулюванням швидкості та насадками RAF R.6639 800W</name>
         <vendorCode>RAFR6639</vendorCode>
       </offer>
-      <offer id="2994421856" available="true">
+      <offer id="2994421856" available="false">
         <name>Крапельна кавоварка на 1000 мл кави та 2800 Вт BITEK BT-100 Кавомашина з постійним фільтром</name>
         <vendorCode>BT100</vendorCode>
       </offer>
@@ -1063,7 +1063,7 @@
         <name>Електрична піч для сніданку 3в1 Rainberg RB-2286B (піч, кавоварка, жаркова поверхня) Червона</name>
         <vendorCode>RB2286</vendorCode>
       </offer>
-      <offer id="2979614166" available="true">
+      <offer id="2979614166" available="false">
         <name>Чайник заварник із магнітним дозатором на підставці 300 мл, H1214, Бронзовий/Заварник для чаю</name>
         <vendorCode>H1214</vendorCode>
       </offer>
@@ -1155,7 +1155,7 @@
         <name>Подрібнювач кухонний електричний (Чопер) RAF R.7703 300 Вт із металевою чашею 3 л</name>
         <vendorCode>RAFR7703</vendorCode>
       </offer>
-      <offer id="3100418780" available="true">
+      <offer id="3100418780" available="false">
         <name>Електрична піч-духовка Zepline ZP-00368 45 л 2200 Вт з конвекцією 360°, грилем і рожном</name>
         <vendorCode>ZP00368</vendorCode>
       </offer>
@@ -1359,7 +1359,7 @@
         <name>Розсувний бездротовий геймпад BSP-D11 для смартфона/планшета, iOS/Android/PC/Switch</name>
         <vendorCode>BSPD11</vendorCode>
       </offer>
-      <offer id="3105604487" available="true">
+      <offer id="3105604487" available="false">
         <name>Дитячі ходунки з ігровою панеллю та батьківською ручкою / Ходунки для дітей із захисним козирком 26X-53 Рожевий</name>
         <vendorCode>Pink26X53</vendorCode>
       </offer>

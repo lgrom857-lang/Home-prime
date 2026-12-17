@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-16 21:08">
+<yml_catalog date="2026-12-17 05:57">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -2614,10 +2614,6 @@
       <offer id="PahA21S" available="false">
         <name>Портативний зарядний пристрій Konfulon A21S Power Bank 40000 mAh 4×USB-A 15W з LED-дисплеєм</name>
         <vendorCode>PahA21S</vendorCode>
-      </offer>
-      <offer id="P101K" available="true">
-        <name>Повербанк AWEI P101K 100000 мА·год, швидка зарядка 22,5 Вт, LED-дисплей, USB-A, Type-C, Micro-USB, зовнішній акумулятор</name>
-        <vendorCode>P101K</vendorCode>
       </offer>
       <offer id="AsKP-93" available="false">
         <name>Повербанк KP-93 40000 мА·год 22,5 Вт, Power Bank із швидкою зарядкою, 2 USB, Type-C, Micro-USB та цифровим дисплеєм</name>

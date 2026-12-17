@@ -1,0 +1,46 @@
+name: HOME PRIME Prom discount audit (read-only)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: home-prime-prom-discount-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependency
+        run: python -m pip install requests
+
+      - name: Audit all Prom products using GET-only API calls
+        env:
+          PROM_API_TOKEN: \${{ secrets.PROM_API_TOKEN }}
+          PROM_CATALOG_MAX_PAGES: "200"
+          PROM_AUDIT_SLEEP: "0.12"
+        run: python prom_discount_audit.py
+
+      - name: Upload read-only audit reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: home-prime-prom-discount-audit
+          path: |
+            prom-discount-audit.csv
+            prom-discount-audit.jsonl
+            prom-discount-audit-summary.txt
+          if-no-files-found: warn
+          retention-days: 14

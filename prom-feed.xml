@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-18 05:28">
+<yml_catalog date="2026-12-18 15:04">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -14,10 +14,6 @@
       <offer id="8677008626" available="true">
         <name>Господарський пилосос Karcher WD 3 V-17/4/20 1000 Вт, 17 л, для сухого та вологого прибирання, з функцією видування</name>
         <vendorCode>951472-X508</vendorCode>
-      </offer>
-      <offer id="3804112196" available="false">
-        <name>Стильний пилосос з фільтром нера 2400Вт/ 35л AL-FA (Польща), Промислові пилососи для електроінструменту, RFJ</name>
-        <vendorCode>951473-K643</vendorCode>
       </offer>
       <offer id="1391167776" available="true">
         <name>Пилосос для збору будівельного пилу (2000Вт / 20л), Пилосос для професійного використання, RFJ</name>
@@ -215,10 +211,6 @@
         <name>Заглибний блендер 5в1 Zepline ZP-073 1500ВТ Чорний</name>
         <vendorCode>BLAZP073</vendorCode>
       </offer>
-      <offer id="1885794547" available="false">
-        <name>Потужний заглибний блендер подрібнювач 5в1 Zepline ZP-073 1500ВТ Білий</name>
-        <vendorCode>WHI073</vendorCode>
-      </offer>
       <offer id="1885796491" available="true">
         <name>Ручний блендер заглибний з мірною склянкою 5в1 Zepline ZP-074 1500ВТ Червоний</name>
         <vendorCode>ZP074</vendorCode>
@@ -343,17 +335,9 @@
         <name>Ручний вертикальний відпарювач для одягу з насадкою на 1500 Вт RAF R.1278W Білий</name>
         <vendorCode>RAFR1278W</vendorCode>
       </offer>
-      <offer id="2960724028" available="false">
-        <name>Ручний відпарювач для вертикального відпарювання та прасування RAF R.1284 1700W</name>
-        <vendorCode>RAFR1284</vendorCode>
-      </offer>
       <offer id="2969244981" available="true">
         <name>Кухонний подрібнювач-блендер Rainberg RB-2339 2 в 1, 1200 Вт, 3 швидкості, скляна та металева чаша</name>
         <vendorCode>RB2339</vendorCode>
-      </offer>
-      <offer id="2971209172" available="false">
-        <name>Електричний кухонний комбайн на 3 літри з неіржавкої сталі RAF R.7729 300W</name>
-        <vendorCode>RAFR7729</vendorCode>
       </offer>
       <offer id="2993580346" available="true">
         <name>Ручний вертикальний відпарювач для одягу на 300 мл і потужністю 1500 Вт BITEK BT-1214 Білий</name>
@@ -374,10 +358,6 @@
       <offer id="2994900433" available="true">
         <name>Ручний відпарювач для одягу Bitek BT-1277G 200 мл 1600 Вт Парогенератор для прасування одягу Зелений</name>
         <vendorCode>BT1277G</vendorCode>
-      </offer>
-      <offer id="2994902041" available="false">
-        <name>Ручний відпарювач 320 мл для прасування одягу Bitek BT-1285В 1600Вт Чорний</name>
-        <vendorCode>BT1285В</vendorCode>
       </offer>
       <offer id="2996369239" available="true">
         <name>Ручний вертикальний відпарювач для одягу на 1600 Вт із резервуаром для води на 200 мл BITEK BT-1277B Чорний</name>
@@ -539,10 +519,6 @@
         <name>Пилосос для листя 3000Вт Parkside (Німеччина), Апарат для прибирання листя, Електричний садовий пилосос, RFJ</name>
         <vendorCode>960415-D522</vendorCode>
       </offer>
-      <offer id="1694880633" available="false">
-        <name>Мультиварка Rainberg Rb-6207 З Фритюрницею, 12 Програм</name>
-        <vendorCode>Rb6207</vendorCode>
-      </offer>
       <offer id="1696400579" available="true">
         <name>Електричний чайник, заскляний Rainberg RB-703, 2 літри Reinberg</name>
         <vendorCode>RB703</vendorCode>
@@ -599,10 +575,6 @@
         <name>Електромеханічна швейна машинка Rainberg RB-110 4.8 Вт</name>
         <vendorCode>NRB110</vendorCode>
       </offer>
-      <offer id="1810832694" available="false">
-        <name>Чайник із гранітним покриттям 3.5 л HR704-5СІР</name>
-        <vendorCode>HR704</vendorCode>
-      </offer>
       <offer id="1816810166" available="true">
         <name>Килимок у ванну 60*40 см. Сірий, стильний, антиковзний, водопоглинальний</name>
         <vendorCode>KOVR85</vendorCode>
@@ -626,10 +598,6 @@
       <offer id="1884497215" available="true">
         <name>М'ясорубка електрична Rainberg RB-673 із соковичавницею і шатківницею 9 насадок 3000W з реверсом</name>
         <vendorCode>RB673</vendorCode>
-      </offer>
-      <offer id="1886521045" available="false">
-        <name>Набір скетч-маркерів 168 шт. для малювання двосторонніх Touch  ⁇  Спиртові маркери для скетчингу</name>
-        <vendorCode>Mar168</vendorCode>
       </offer>
       <offer id="1931029125" available="true">
         <name>Набір каструль із неіржавкої сталі Zepline ZP-076 Німеччина 18 предметів Набір посуду</name>
@@ -658,10 +626,6 @@
       <offer id="2561376663" available="true">
         <name>Акумуляторна мінімізова Electric chain saw 8 дюймів + 2 акумулятори 48V Мініпила садова</name>
         <vendorCode>SP488</vendorCode>
-      </offer>
-      <offer id="3177790819" available="false">
-        <name>Пускозарядний пристрій 965A 4в1 з компресором 150 PSI Jump Starter 12 В, Power Bank, LED ліхтар</name>
-        <vendorCode>965A</vendorCode>
       </offer>
       <offer id="3176167810" available="true">
         <name>Лазерний рівень самовирівнювальний, Лазерний нівелір 3 промені, Високоточний нівелір</name>
@@ -723,10 +687,6 @@
         <name>Безщіткова акумуляторна електрична циркулярна пила, 2000 Вт 125 мм</name>
         <vendorCode>BRU125</vendorCode>
       </offer>
-      <offer id="3019534626" available="false">
-        <name>Домкрат гідравлічний 5 тонн для авто / Сталевий однократний домкрат / Пляшковий домкрат</name>
-        <vendorCode>DOM3000</vendorCode>
-      </offer>
       <offer id="3156948947" available="true">
         <name>Автоматична кавомашина Lynberg Cafe Lux 20K LB5803 20 бар, 3000Вт з сенсорним керуванням</name>
         <vendorCode>LB5803</vendorCode>
@@ -754,10 +714,6 @@
       <offer id="2949010339" available="true">
         <name>Сендвіч-мейкер з 3 змінними формами й антипригарним покриттям RAF R.2221 1400W</name>
         <vendorCode>RAFR2221</vendorCode>
-      </offer>
-      <offer id="2760489832" available="false">
-        <name>Електрична настільна м'ясорубка з насадками RAF R.3392 2000 Вт</name>
-        <vendorCode>R3392</vendorCode>
       </offer>
       <offer id="2443764663" available="true">
         <name>Вафельниця 4в1 Zepline 2200W ZP-801 Мультимейкер зі змінними панелями для сендвічів вафель гриль горішниця</name>
@@ -859,10 +815,6 @@
         <name>Електричний міксер на 6 швидкостей і комплектом насадок RAF R.6606 1400W</name>
         <vendorCode>RAFR6606</vendorCode>
       </offer>
-      <offer id="3001340091" available="false">
-        <name>Багатофункціональний прес-гриль 3в1 Zepline ZP-810 3500W</name>
-        <vendorCode>ZP810</vendorCode>
-      </offer>
       <offer id="3100450478" available="true">
         <name>Планетарний тістоміс Zepline ZP-9832 White 3500 Вт із металевою чашею і 3 насадками для тіста, крему та збивання</name>
         <vendorCode>WH9832</vendorCode>
@@ -923,10 +875,6 @@
         <name>Електричний ручний міксер з регулюванням швидкості та насадками RAF R.6639 800W</name>
         <vendorCode>RAFR6639</vendorCode>
       </offer>
-      <offer id="2994421856" available="false">
-        <name>Крапельна кавоварка на 1000 мл кави та 2800 Вт BITEK BT-100 Кавомашина з постійним фільтром</name>
-        <vendorCode>BT100</vendorCode>
-      </offer>
       <offer id="3052930986" available="true">
         <name>Електричний ручний міксер з 5 швидкостями та турборежимом RAF R.6663W 800W</name>
         <vendorCode>RAF6663W</vendorCode>
@@ -934,10 +882,6 @@
       <offer id="2888444569" available="true">
         <name>Кавомашина автоматична Zepline ZP-6807 1500 Вт з кавомолкою та капучинатором 20 Бар</name>
         <vendorCode>ZP6807</vendorCode>
-      </offer>
-      <offer id="3053838412" available="false">
-        <name>Кавомашина з подвійним заварюванням, кавомолкою та капучинатором RAF 0204</name>
-        <vendorCode>RAF0204</vendorCode>
       </offer>
       <offer id="2711357393" available="true">
         <name>Кавомашина універсальна 8 напоїв Zepline ZP 6806 3000 Вт Сенсорна кавоварка для меленої кави капсул</name>
@@ -987,17 +931,9 @@
         <name>Електрична кексниця RAF R.2510, 1400 Вт, на 8 порцій/форма для випікання Cake Maker</name>
         <vendorCode>RAF2510</vendorCode>
       </offer>
-      <offer id="2389257198" available="false">
-        <name>Локшина-Равіольниця-Тестораскатка 3в1 з неіржавкої сталі</name>
-        <vendorCode>LAP31</vendorCode>
-      </offer>
       <offer id="2024852863" available="true">
         <name>Млискуча для панкейків, оладок RAF R510 з антипригарним покриттям 1600ВТ</name>
         <vendorCode>RAFR510</vendorCode>
-      </offer>
-      <offer id="3059603320" available="false">
-        <name>Багатофункціональна компактна кавомашина RAF R.147 для еспресо, американо та капучино (280 мл), чорна</name>
-        <vendorCode>RAFR147</vendorCode>
       </offer>
       <offer id="2881336660" available="true">
         <name>Електрична млинець для панкейків та оладок RAF R.2508 1200 Вт на 4 диски з антипригарним покриттям</name>
@@ -1063,10 +999,6 @@
         <name>Електрична піч для сніданку 3в1 Rainberg RB-2286B (піч, кавоварка, жаркова поверхня) Червона</name>
         <vendorCode>RB2286</vendorCode>
       </offer>
-      <offer id="2979614166" available="false">
-        <name>Чайник заварник із магнітним дозатором на підставці 300 мл, H1214, Бронзовий/Заварник для чаю</name>
-        <vendorCode>H1214</vendorCode>
-      </offer>
       <offer id="2432692534" available="true">
         <name>Набір каструль Rainberg RB-604 6 предметів, набір кухонного неіржавкого посуду з кришками</name>
         <vendorCode>RB604</vendorCode>
@@ -1074,10 +1006,6 @@
       <offer id="2290748657" available="true">
         <name>Вафельниця електрична кругла апарат для пончиків Rainberg RB-2275 3в1 1800 Вт</name>
         <vendorCode>RB2275</vendorCode>
-      </offer>
-      <offer id="2900914084" available="false">
-        <name>Тостер Sokany HJT-008S на 2 скибочки, 800 Вт/Мелетостер для хліба/Електричний тостер подвійний</name>
-        <vendorCode>HJT008S</vendorCode>
       </offer>
       <offer id="2606654157" available="true">
         <name>Електричний гриль-барбекю Rainberg RB-2292 Настільний електрогриль з решіткою BBQ 3000 Вт</name>
@@ -1094,10 +1022,6 @@
       <offer id="2900844571" available="true">
         <name>Електрична м'ясорубка 4в1 SOKANY SK-06010 (1000 Вт) | Універсальний кухонний комбайн із соковичавницею</name>
         <vendorCode>SK06010</vendorCode>
-      </offer>
-      <offer id="3059473932" available="false">
-        <name>Набір алюмінієвих сковорідок 3+3 шт зі знімною ручкою та кришками RAF R.80005 Червоний</name>
-        <vendorCode>RAFR80005</vendorCode>
       </offer>
       <offer id="2729700094" available="true">
         <name>Фритюрниця Rainberg RB-2318 об’ємом 8,5 літрів Чорний</name>
@@ -1142,10 +1066,6 @@
       <offer id="2761242706" available="true">
         <name>Газова плита Rainberg RB-2233 2 конфорки Настільна для балона</name>
         <vendorCode>RB2233</vendorCode>
-      </offer>
-      <offer id="2290703142" available="false">
-        <name>Газова плита таганок Rainberg RB-2230 на 1 конфорку в стилі High-tech</name>
-        <vendorCode>RB2230</vendorCode>
       </offer>
       <offer id="2763184166" available="true">
         <name>Гриль і барбекю 2-в-1: Огляд універсального Crownberg CB-1082 2000 Вт</name>
@@ -1195,10 +1115,6 @@
         <name>Індукційна плита на 1 конфорку Rainberg RB-2279 3500 Вт портативна одна конфорка</name>
         <vendorCode>RB2279</vendorCode>
       </offer>
-      <offer id="2290730421" available="false">
-        <name>Плита Rainberg RB-2280 індукційна 2800 Вт Електрична настільна плита</name>
-        <vendorCode>RB2280</vendorCode>
-      </offer>
       <offer id="2342420937" available="true">
         <name>Мультипекар Sokany SK-08053 з антипригарним покриттям 1200 Вт</name>
         <vendorCode>SK08053</vendorCode>
@@ -1206,10 +1122,6 @@
       <offer id="2143942356" available="true">
         <name>М'ясорубка електрична Rainberg 3800W з насадками та реверсом RB-2272</name>
         <vendorCode>RB2272</vendorCode>
-      </offer>
-      <offer id="2013907451" available="false">
-        <name>Набір котлів Higher Kitchen з антипригарним покриттям, Набір круглих каструль із кришками, HK-325 Червоний</name>
-        <vendorCode>REDHK325</vendorCode>
       </offer>
       <offer id="3199752061" available="true">
         <name>Електронні гойдалки/Місячі гойдалки-шезлонг Ingenuity SimpleComfort 2в1/Заколисувальний центр для дітей 6 швидкостей</name>
@@ -1239,10 +1151,6 @@
         <name>Дитячий ігровий манеж складаний 120×100×55 см, безпечний манеж для дітей, сірий X-778</name>
         <vendorCode>4943</vendorCode>
       </offer>
-      <offer id="3175125294" available="false">
-        <name>Мішень Настінна Боксерська З Bluetooth Музичний Тренажер Для Боксу З Підсвіткою 6 Зон</name>
-        <vendorCode>6085</vendorCode>
-      </offer>
       <offer id="3200370903" available="true">
         <name>Дитячий ігровий манеж / Манеж-для дітей 130х65х100см / Складаний дитячий манеж з баскетбольним кільцем</name>
         <vendorCode>GreyG6812</vendorCode>
@@ -1250,10 +1158,6 @@
       <offer id="3200379628" available="true">
         <name>Дитячий ігровий манеж/Манеж для дітей 130х65х100 см/Складаний дитячий манеж з баскетбольним кільцем Рожевий</name>
         <vendorCode>PinkG6812</vendorCode>
-      </offer>
-      <offer id="3163826659" available="false">
-        <name>Радіокерована дрифт-машинка QY66-D7 AND H7, Червона/Год автомобіля й квадрокоптера для ігор/ Машинка на пульті керування</name>
-        <vendorCode>QY66D7</vendorCode>
       </offer>
       <offer id="2296345249" available="true">
         <name>Дисковий електричний чайник Rainberg RB-709 скляний з підсвіткою</name>
@@ -1303,10 +1207,6 @@
         <name>Дитячий стільчик-трансформер F005 для годування, ігровий і обідній, 3-в-1, рожевий</name>
         <vendorCode>PINKF005</vendorCode>
       </offer>
-      <offer id="3194778186" available="false">
-        <name>Дитяча парта-трансформер 26X-158 зі стільцем і полицями, регульована за висотою Зростаюча шкільна парта 26X-158 для навчання</name>
-        <vendorCode>26X158</vendorCode>
-      </offer>
       <offer id="3099678952" available="true">
         <name>Блакитний Триколісний велосипед Baby Carriage 588 / Велосипед з батьківською ручкою і кошиком/Велосипед-коляска</name>
         <vendorCode>BlueCarriage588</vendorCode>
@@ -1318,10 +1218,6 @@
       <offer id="3011128882" available="true">
         <name>Дитяче крісло-гойдалка 68110-1 X-642 з вібрацією та дугою з іграшками, Синій</name>
         <vendorCode>X642</vendorCode>
-      </offer>
-      <offer id="2373308628" available="false">
-        <name>Тренувальний боксерський тренажер із музикою і підсвіткою 33 см Boxing target Настінна мішень для боксу</name>
-        <vendorCode>BOXTA33</vendorCode>
       </offer>
       <offer id="3099646266" available="true">
         <name>Баскетбольне кільце з електронним табло/Бузковий набір для баскетболу М'яч і Щит із кільцем зі звуковими ефектами</name>
@@ -1359,10 +1255,6 @@
         <name>Розсувний бездротовий геймпад BSP-D11 для смартфона/планшета, iOS/Android/PC/Switch</name>
         <vendorCode>BSPD11</vendorCode>
       </offer>
-      <offer id="3105604487" available="false">
-        <name>Дитячі ходунки з ігровою панеллю та батьківською ручкою / Ходунки для дітей із захисним козирком 26X-53 Рожевий</name>
-        <vendorCode>Pink26X53</vendorCode>
-      </offer>
       <offer id="3105501743" available="true">
         <name>Електронна люлька для немовлят із пультом і москітною сіткою на коліщатках Х-651</name>
         <vendorCode>4944</vendorCode>
@@ -1399,14 +1291,6 @@
         <name>Дитяча машина-толокар S-628 "Retro Style" з LED-підсвічуванням, музичним кермом та багажником (Бежевий)</name>
         <vendorCode>S628</vendorCode>
       </offer>
-      <offer id="2906035346" available="false">
-        <name>Ігровий автомат з іграшками Ведмедик, акумуляторний, USB-зарядка, 5 іграшок і 5 монет</name>
-        <vendorCode>US9316</vendorCode>
-      </offer>
-      <offer id="2403144477" available="false">
-        <name>Перегонова машинка на пульті керування з ефектом пари підсвіткою і звуковими ефектами 21016 Синій</name>
-        <vendorCode>N21016</vendorCode>
-      </offer>
       <offer id="2889989546" available="true">
         <name>Робот-собака Stunt Robot Dog H29-1 на радіокеруванні з LED-підсвіткою й 8 колесами Mecanum</name>
         <vendorCode>H291</vendorCode>
@@ -1427,10 +1311,6 @@
         <name>Дитячий набір для купання PopyPapa Baby 5-в-1 |  Складана дитяча ванночка зі стійкою | Сидіння для купання новонароджених</name>
         <vendorCode>X652</vendorCode>
       </offer>
-      <offer id="3011125822" available="false">
-        <name>Туалетний столик для дівчинки з дзеркалом і світлом + стільчик, 75х60х32.5 см, X-386, Рожевий/Ігровий набір для дівчинки</name>
-        <vendorCode>X386</vendorCode>
-      </offer>
       <offer id="2804799806" available="true">
         <name>Інтерактивний бойовий робот JJRC R33 з пультом | ІЧ-керування, світло, звук, стрільба, танці</name>
         <vendorCode>JJRCR33</vendorCode>
@@ -1446,10 +1326,6 @@
       <offer id="3011682184" available="true">
         <name>Дитяче м'яке крісло-сидіння з дугою "Червоний Міккі" X-636, ігровий центр для немовлят</name>
         <vendorCode>X636RDMICKEY</vendorCode>
-      </offer>
-      <offer id="3011682259" available="false">
-        <name>Дитяче плюшеве крісло "Жовте Каченя" X-636, м'яке сидіння для малюків з іграшками</name>
-        <vendorCode>X636YLDUCK</vendorCode>
       </offer>
       <offer id="2430255512" available="true">
         <name>Ігровий будиночок-намет із тунелем для ігор удома та вулиці</name>
@@ -1491,37 +1367,13 @@
         <name>Дитячий набір брязкалець + м'яка іграшка X-653 / Подарунковий набір дитячих брязкалець 8 шт.</name>
         <vendorCode>Х653</vendorCode>
       </offer>
-      <offer id="3011682539" available="false">
-        <name>М'яке крісло-сидіння "Персикова Сова" X-636, дитячий диванчик для відпочинку</name>
-        <vendorCode>X636PHOWL</vendorCode>
-      </offer>
-      <offer id="3011682715" available="false">
-        <name>Плюшеве крісло-сидіння для дитини "Блакитний Зайчик" X-636, м'який диван з дугою</name>
-        <vendorCode>X636BLBUNNY</vendorCode>
-      </offer>
       <offer id="2178827370" available="true">
         <name>Інтерактивний папугу Funny Parrot для мовних навичок TT8005 Жовтий</name>
         <vendorCode>TT8005YELL</vendorCode>
       </offer>
-      <offer id="2998586404" available="false">
-        <name>Дитяча складна гойдалка Esonstyle X623 рожева, з козирком від сонця, музикою та підсвіткою, для дому і вулиці</name>
-        <vendorCode>PINK623</vendorCode>
-      </offer>
       <offer id="3010604841" available="true">
         <name>Столик складаний і стілець Bambi 60х40 см Дитячий столик зі стільчиком — підходить для письма, читання, занять творчістю або гри X</name>
         <vendorCode>X398</vendorCode>
-      </offer>
-      <offer id="3010658203" available="false">
-        <name>Дитячий складний набір меблів Bambi (столик та стільчик) 60х40 см, рожевий, з регулюванням висоти X-399</name>
-        <vendorCode>X399</vendorCode>
-      </offer>
-      <offer id="3011682863" available="false">
-        <name>Дитяче м'яке крісло-сидіння "Рожевий Зайчик" X-636, плюшевий пуф для дівчинки</name>
-        <vendorCode>X636PK</vendorCode>
-      </offer>
-      <offer id="3011682917" available="false">
-        <name>М'яке крісло-сидіння для дитини "Зелене Жабеня" X-636, плюшевий пуф з дугою</name>
-        <vendorCode>X636GNFROG</vendorCode>
       </offer>
       <offer id="2176890598" available="true">
         <name>Інтерактивна іграшка-повторяшка папуг Funny Parrot TT8005 Зелений</name>
@@ -1550,10 +1402,6 @@
       <offer id="3142138591" available="true">
         <name>Надувне ліжко-шезлонг для кемпінгу та пляжу BS-14 S-подібне з флокованим покриттям. Надувне крісло.</name>
         <vendorCode>BS14</vendorCode>
-      </offer>
-      <offer id="3161546763" available="false">
-        <name>Туристична складана ковдра для кемпінгу 200×140 см із водовідштовхувальним покриттям DWR і сумкою-чохлом, 780 г, чорне</name>
-        <vendorCode>BLK200140</vendorCode>
       </offer>
       <offer id="3161541272" available="true">
         <name>Водонепроникна пухова ковдра 200x140 см для туризму та походів</name>
@@ -1626,10 +1474,6 @@
       <offer id="2024149112" available="true">
         <name>Тактичний спальник утеплений 200×80 см ARMY</name>
         <vendorCode>ARM280</vendorCode>
-      </offer>
-      <offer id="3154703611" available="false">
-        <name>Надувне двоспальне ліжко із вбудованим насосом та зі знімною спинкою JR-CH015 203×152×36 см</name>
-        <vendorCode>JRCH015</vendorCode>
       </offer>
       <offer id="3149395381" available="true">
         <name>Драбина-трансформер Телескопічна 4.2 м (2.1+2.1) Навантаження 150 кг Антиковзні ніжки</name>
@@ -1707,10 +1551,6 @@
         <name>Wi-Fi камера відеоспостереження 5 Мп HX A 1536C/Вайфай камера з датчиком руху/Полична камера WiFi</name>
         <vendorCode>HXA1536C</vendorCode>
       </offer>
-      <offer id="2677636197" available="false">
-        <name>Підлогова пересувна 4 ярусна полиця-етажерка на колесах SKLM-11 104х40х26 см</name>
-        <vendorCode>NNSKLM</vendorCode>
-      </offer>
       <offer id="2934590048" available="true">
         <name>Приліжкова тумба з сенсорною LED-підсвіткою, USB та Bluetooth SZXF01, з екошкіри, біла</name>
         <vendorCode>SZXF01</vendorCode>
@@ -1718,10 +1558,6 @@
       <offer id="2985551798" available="true">
         <name>Туалетний стіл ік з LED-дзеркалом у формі серця, пуфиком і шухлядами STL-MD 89</name>
         <vendorCode>STLMD89</vendorCode>
-      </offer>
-      <offer id="3099603851" available="false">
-        <name>Комп'ютерний стіл 1849 білий 60×60×80 см Стіл для ноутбука, навчання та роботи 1849 з полицями для дому та офісу</name>
-        <vendorCode>Dash1849</vendorCode>
       </offer>
       <offer id="3155358402" available="true">
         <name>Акумуляторний фрезер по дереву, RD00-603, Синій / Фрезер-триммер акумуляторний / Ручний фрезерний верстат</name>
@@ -1747,25 +1583,13 @@
         <name>Фарборозпилювач електричний Electric Paint Sprayer Elite</name>
         <vendorCode>EPS50</vendorCode>
       </offer>
-      <offer id="3141986120" available="false">
-        <name>Швабра для підлоги, з відтискачем і мікрофіброю 42 см, M06, Сіра/Швабра плоска з віджиманням/ Металева швабра самоочисна</name>
-        <vendorCode>LY1247</vendorCode>
-      </offer>
       <offer id="3100380225" available="true">
         <name>Пароочисник 28в1 для домівки Zepline ZP-819 3000Вт 1500 мл</name>
         <vendorCode>ZP819</vendorCode>
       </offer>
-      <offer id="2855155126" available="false">
-        <name>Надувний диван двомісний із флокованим покриттям XL-1134 138х87х71 см</name>
-        <vendorCode>XL1134</vendorCode>
-      </offer>
       <offer id="3132926269" available="true">
         <name>Стілець-шезлонг складаний/ Крісло для відпочинку на природі/Сстал для риболовлі з чохлом</name>
         <vendorCode>RD3503</vendorCode>
-      </offer>
-      <offer id="3159750264" available="false">
-        <name>Приліжковий столик із регульованою висотою 60х40 см, G-60, Чорний/Приставний стіл/ Журнальний столик на коліщатках</name>
-        <vendorCode>G60</vendorCode>
       </offer>
       <offer id="2934599615" available="true">
         <name>Розумна приліжкова тумба SZXF01 з Bluetooth-колонкою, USB і сенсорною підсвіткою, 2 шухляди, МДФ/екошкіра, сіра</name>
@@ -1799,10 +1623,6 @@
         <name>Бездротовий портативний повітровід подвійного призначення з повітродувкою Machine for cleaning 2 акумулятори</name>
         <vendorCode>NNML22</vendorCode>
       </offer>
-      <offer id="2574022616" available="false">
-        <name>Вертикальний пилосос 2 в 1 з циклонним фільтром GOLDBERG GB-9902 5200 Вт Чорний</name>
-        <vendorCode>GB9902</vendorCode>
-      </offer>
       <offer id="3102802011" available="true">
         <name>Садовий світильник SSP-02 Комплект 4 шт. / Ліхтар на сонячній панелі, акумуляторі / Комплект автоматичних ліхтарів для саду</name>
         <vendorCode>SSP02</vendorCode>
@@ -1826,10 +1646,6 @@
       <offer id="2934572246" available="true">
         <name>Приліжкова тумба з екошкіри з LED-підсвіткою та двома висувними шухлядами (світла)</name>
         <vendorCode>MBXFO1</vendorCode>
-      </offer>
-      <offer id="2856530595" available="false">
-        <name>Туалетний столик STL-MD 73 з дзеркалом і LED-підсвіткою, з полицями та ящиками, білий</name>
-        <vendorCode>STLMD73</vendorCode>
       </offer>
       <offer id="3136553716" available="true">
         <name>Сучасна тумба під телевізор із полицями з дзеркального скла AND YM174</name>
@@ -1879,10 +1695,6 @@
         <name>Настінний годинник 6669R/ Електронний LED-годинник/RGB годинник з пультом</name>
         <vendorCode>6669R</vendorCode>
       </offer>
-      <offer id="3151726702" available="false">
-        <name>Селфі-штатив Q13 з LED-підсвіткою/Тропод з AI-автовідстеженням обличчя/Смарт штатив для телефона до 180 см</name>
-        <vendorCode>Q13</vendorCode>
-      </offer>
       <offer id="3147977058" available="true">
         <name>Годинник настінний (GH8011A) (Календар, температура, вологий, пульт)</name>
         <vendorCode>GH8011A</vendorCode>
@@ -1931,22 +1743,6 @@
         <name>Селфі-палиця з кільцевою RGB LED-лампою та функцією AI-автовідстеження/штатив P100 з Bluetooth 5.2 Type-C</name>
         <vendorCode>P100</vendorCode>
       </offer>
-      <offer id="3151158354" available="false">
-        <name>Проєктор 4K Android A10 720P Wi-Fi Bluetooth 5.2 з автофокусом</name>
-        <vendorCode>A10</vendorCode>
-      </offer>
-      <offer id="3150393581" available="false">
-        <name>Смарт-проектор M300 MAX Android 11 HD 720P Wi-Fi Bluetooth з поворотним кріпленням</name>
-        <vendorCode>HA195</vendorCode>
-      </offer>
-      <offer id="3169209196" available="false">
-        <name>Поворотна вологозахисна 4G камера 4 лінзи/Поворотна камера V380 PRO</name>
-        <vendorCode>G0605</vendorCode>
-      </offer>
-      <offer id="3151144919" available="false">
-        <name>Штатив трипод Q625 з AI-автовідстеженням обличчя, поворот 360 °</name>
-        <vendorCode>Q625</vendorCode>
-      </offer>
       <offer id="3163270668" available="true">
         <name>WIFI камера відеоспостереження 6MP, TY305, Біла/Вайфай відеоняня/Поворотна камера 360/IP Камера з керуванням телефоном</name>
         <vendorCode>TY305</vendorCode>
@@ -1971,29 +1767,13 @@
         <name>5-мегапіксельна 2,8-дюймова Wi-Fi Голосова камера відеоняня з відеодзвінком</name>
         <vendorCode>WIFI555</vendorCode>
       </offer>
-      <offer id="3152483247" available="false">
-        <name>Смарт штатив-трипод C12 з LED-підсвіткою і функцією AI автовідстеження + пульт 1.8 м</name>
-        <vendorCode>C12</vendorCode>
-      </offer>
       <offer id="2182984045" available="true">
         <name>Вентилятор Rainberg RB-1802 | Напольний вентилятор | Вентилятор для дома</name>
         <vendorCode>RB1802</vendorCode>
       </offer>
-      <offer id="2024155388" available="false">
-        <name>3D-Ручка 3Dpen З Lcd Екраном Повний Набір Пластик Рожевий</name>
-        <vendorCode>PEPINK33</vendorCode>
-      </offer>
-      <offer id="2024160000" available="false">
-        <name>3d-ручка для дитячої творчості 3Dpen З Lcd Екраном Повний Набір Пластик Жовтий</name>
-        <vendorCode>PENYELO33</vendorCode>
-      </offer>
       <offer id="2024794311" available="true">
         <name>Квадратна скринька для прикрас Колір: Чорний</name>
         <vendorCode>BLACK100</vendorCode>
-      </offer>
-      <offer id="2030883199" available="false">
-        <name>Електронний сейф-копилка Number Banc "Банкомат" дитячий подарунок із кодовим замком Чорний</name>
-        <vendorCode>NBL4624</vendorCode>
       </offer>
       <offer id="2032164974" available="true">
         <name>Дитячий столик проєктор для малювання Projector Painting набір із проєктором, 24 слайди, фломастери Синій</name>
@@ -2026,14 +1806,6 @@
       <offer id="2131286514" available="true">
         <name>Килимок вологопоглинальний для ванної кімнати 3D Мармур 50х80 см</name>
         <vendorCode>MR5080</vendorCode>
-      </offer>
-      <offer id="2131295912" available="false">
-        <name>Портативний СИНІЙ дитячий міні принтер (Mini Printer), термопринтер, кишеньковий дитячий принтер</name>
-        <vendorCode>PRI570</vendorCode>
-      </offer>
-      <offer id="2131300433" available="false">
-        <name>Портативний Рожевий міні принтер 1 рулон Mini Printer термопринтер кишеньковий дитячий принтер термо принтер</name>
-        <vendorCode>PINK570</vendorCode>
       </offer>
       <offer id="2134920851" available="true">
         <name>Зволожувач повітря портативний Kinscoter Guardian Wolf SH-L162 аромадифузор електричний 650 мл White</name>
@@ -2131,10 +1903,6 @@
         <name>Гамак туристичний 260х140 см з москітною сіткою та кишенею GMSK-01 260х140см Піксель</name>
         <vendorCode>GMSK01</vendorCode>
       </offer>
-      <offer id="2537760491" available="false">
-        <name>Складане крісло складане для пікніка та риболовлі "Павук" чорний</name>
-        <vendorCode>PY100</vendorCode>
-      </offer>
       <offer id="2551188548" available="true">
         <name>Фен для волосся з концентратором і функцією холодного повітря на 1000W Hairdryer XL1248</name>
         <vendorCode>XL1248</vendorCode>
@@ -2170,10 +1938,6 @@
       <offer id="224-PI-606" available="true">
         <name>Автомагнітола PI-606 Toyota / Магнітола 2DIN Android 10.0, 3/32 ГБ, / Мультимедійна система GPS, Bluetooth, Wi-Fi</name>
         <vendorCode>224-PI-606</vendorCode>
-      </offer>
-      <offer id="sp45210" available="false">
-        <name>Зарядний пристрій автомобільний для акумулятора Battery Charger UKC MA-1230A 30A</name>
-        <vendorCode>sp45210</vendorCode>
       </offer>
       <offer id="nav49046" available="true">
         <name>Перетворювач напруги UKC 1500 Вт 24v 220v інвертор 1500w 24в 220в</name>
@@ -2371,10 +2135,6 @@
         <name>Електричний баштовий обігрівач, тепловентилятор білий, 2000 Вт, 3 режими обігріву</name>
         <vendorCode>2018903</vendorCode>
       </offer>
-      <offer id="G9133" available="false">
-        <name>Портативний обігрівач від мережі, 500Вт, Настільний тепловентилятор / Електрообігрівач KRT-01</name>
-        <vendorCode>G9133</vendorCode>
-      </offer>
       <offer id="20112738" available="true">
         <name>Портативний обігрівач, тепловентилятор Wonder Heater 900 Вт з таймером KLW-019A1</name>
         <vendorCode>20112738</vendorCode>
@@ -2383,21 +2143,9 @@
         <name>Настінний кондиціонер-обігрівач Domotec MS-5963 White 2000Вт з пультом та сушаркою</name>
         <vendorCode>MS-5963</vendorCode>
       </offer>
-      <offer id="VEN-1367" available="false">
-        <name>Тепловентилятор обігрівач Portable Fan Heater HQ30-300BS</name>
-        <vendorCode>VEN-1367</vendorCode>
-      </offer>
       <offer id="SK-18036" available="true">
         <name>Обігрівач настінний SOKANY SK-18036 2000 Вт з пультом та сушаркою</name>
         <vendorCode>SK-18036</vendorCode>
-      </offer>
-      <offer id="SK-18035" available="false">
-        <name>Обігрівач настінний кондиціонер SOKANY SK-18035 2000 Вт з пультом та сушаркою</name>
-        <vendorCode>SK-18035</vendorCode>
-      </offer>
-      <offer id="Heater" available="false">
-        <name>Тепловентилятор керамічний дистанційним керуванням 2000W</name>
-        <vendorCode>Heater</vendorCode>
       </offer>
       <offer id="2019836" available="true">
         <name>Підлоговий кондиціонер-обігрівач MS-1630 3в1 / Електричний кондиціонер DOMOTEC з поворотом на 90 ° з функцією зволоження</name>
@@ -2587,10 +2335,6 @@
         <name>Краскопульт електричний, 800мл, 2,5 бар, Синій / Пульверизатор для фарби / Фарборозпилювач</name>
         <vendorCode>MW37</vendorCode>
       </offer>
-      <offer id="21233" available="false">
-        <name>Акумуляторний садовий секатор 24V + 2 акумулятори Сучкоріз / Акумуляторні садові ножиці Crafting tools</name>
-        <vendorCode>21233</vendorCode>
-      </offer>
       <offer id="2127904" available="true">
         <name>Акумуляторна ланцюгова пила 12 inch Electric SAW YELLOW 1600Вт 21V Li-Ion 7904</name>
         <vendorCode>2127904</vendorCode>
@@ -2599,25 +2343,9 @@
         <name>Акумуляторна ланцюгова міні-пила 6 inch Electric SAW BLUE кейсом / 2 акумулятори 4А/год 8644</name>
         <vendorCode>2128644</vendorCode>
       </offer>
-      <offer id="2053542" available="false">
-        <name>Автомобільний відеореєстратор Full HD 1080P на 3 камери з нічною зйомкою та G-сенсором</name>
-        <vendorCode>2053542</vendorCode>
-      </offer>
-      <offer id="2055883" available="false">
-        <name>Автомобільний відеореєстратор на 3 камери Full HD 1080p з дисплеєм, поворотними об’єктивами та підтримкою 4-канального запису</name>
-        <vendorCode>2055883</vendorCode>
-      </offer>
       <offer id="24020113" available="true">
         <name>Повербанк 80000 мАч, зовнішній акумулятор із зарядними кабелями</name>
         <vendorCode>24020113</vendorCode>
-      </offer>
-      <offer id="PahA21S" available="false">
-        <name>Портативний зарядний пристрій Konfulon A21S Power Bank 40000 mAh 4×USB-A 15W з LED-дисплеєм</name>
-        <vendorCode>PahA21S</vendorCode>
-      </offer>
-      <offer id="AsKP-93" available="false">
-        <name>Повербанк KP-93 40000 мА·год 22,5 Вт, Power Bank із швидкою зарядкою, 2 USB, Type-C, Micro-USB та цифровим дисплеєм</name>
-        <vendorCode>AsKP-93</vendorCode>
       </offer>
       <offer id="14569" available="true">
         <name>Кемпінговий газовий балон Турист на 8 л з пальником</name>
@@ -2627,10 +2355,6 @@
         <name>Столик трансформер для ноутбука Laptop Table T8</name>
         <vendorCode>pr2541387</vendorCode>
       </offer>
-      <offer id="10484" available="false">
-        <name>Дитячий стіл проектор для малювання з підсвічуванням Projector Painting РОЖОВИЙ</name>
-        <vendorCode>10484</vendorCode>
-      </offer>
       <offer id="50900000002/1" available="true">
         <name>Рожевий Дитячий стіл проектор для малювання з підсвічуванням Projector Painting 24 Деталі</name>
         <vendorCode>50900000002/1</vendorCode>
@@ -2638,10 +2362,6 @@
       <offer id="50900000002/2" available="true">
         <name>Блакитний Дитячий стіл проектор для малювання з підсвічуванням Projector Painting 24 Деталі</name>
         <vendorCode>50900000002/2</vendorCode>
-      </offer>
-      <offer id="50900000002/3" available="false">
-        <name>Жовтий Дитячий стіл проектор для малювання з підсвічуванням Projector Painting 24 Деталі</name>
-        <vendorCode>50900000002/3</vendorCode>
       </offer>
       <offer id="50900000002" available="true">
         <name>Дитячий стіл проектор для малювання з підсвічуванням Projector Painting 24 Деталі</name>
@@ -2683,10 +2403,6 @@
         <name>Столик інтер'єрний для дому, для ноутбука AND-1928</name>
         <vendorCode>2054921</vendorCode>
       </offer>
-      <offer id="5094625" available="false">
-        <name>Регульована парта дитяча зі стільчиком та підставкою | Стіл письмовий регульований</name>
-        <vendorCode>5094625</vendorCode>
-      </offer>
       <offer id="M17566" available="true">
         <name>Стіл приліжковий / комп'ютерний на колесах DASH-1846 60х40х60-85 см</name>
         <vendorCode>M17566</vendorCode>
@@ -2694,10 +2410,6 @@
       <offer id="M17578" available="true">
         <name>Приліжковий кавовий столик Flower 40х30х60 см</name>
         <vendorCode>M17578</vendorCode>
-      </offer>
-      <offer id="M17581" available="false">
-        <name>Журнальний столик з регулюванням висоти та оборотом 360° з нахилом Темне-дерево</name>
-        <vendorCode>M17581</vendorCode>
       </offer>
       <offer id="M17582" available="true">
         <name>Журнальний столик з регулюванням висоти та оборотом 360° з нахилом Мармур</name>
@@ -2719,10 +2431,6 @@
         <name>Мультифункціональний столик з конструктором та мольбертом 6в1 / Дитячий стіл для творчості 108 деталей</name>
         <vendorCode>24455205</vendorCode>
       </offer>
-      <offer id="5094791" available="false">
-        <name>Дитячий туалетний столик з табуретом / Дитячий столик для макіяжу та ігор / Набір салон краси X-386</name>
-        <vendorCode>5094791</vendorCode>
-      </offer>
       <offer id="5094824" available="true">
         <name>Дитячий набір стіл і стілець Bambi, складаний столик 60×40 см</name>
         <vendorCode>5094824</vendorCode>
@@ -2730,10 +2438,6 @@
       <offer id="5094824/1" available="true">
         <name>Дитячий набір стіл і стілець Bambi, складаний столик 60×40 см, блакитний</name>
         <vendorCode>5094824/1</vendorCode>
-      </offer>
-      <offer id="5094824/2" available="false">
-        <name>Дитячий набір стіл і стілець Bambi, складаний столик 60×40 см, рожевий</name>
-        <vendorCode>5094824/2</vendorCode>
       </offer>
       <offer id="G10214" available="true">
         <name>Набір туристичних меблів / Складаний стіл 96х56см + 4 стільці 38х38х64см</name>
@@ -2754,10 +2458,6 @@
       <offer id="G10216" available="true">
         <name>Стіл складаний туристичний 116х58х43см Коричневий / Стіл для пікніка, кемпінгу з чохлом</name>
         <vendorCode>G10216</vendorCode>
-      </offer>
-      <offer id="VEN-155/2" available="false">
-        <name>Чорний Стіл складний 120x55x50 см у чохлі / Туристичний розкладний компактний стіл</name>
-        <vendorCode>VEN-155/2</vendorCode>
       </offer>
       <offer id="2055759" available="true">
         <name>Столик для ноутбука / Комп'ютерний стіл з регулюванням</name>
@@ -2819,10 +2519,6 @@
         <name>Комп'ютерний столик на коліщатках / Приліжковий стіл з регульованою висотою 60x40см / Приставний столик з 1 полицею Чорний</name>
         <vendorCode>M17807/3</vendorCode>
       </offer>
-      <offer id="50900000002/4" available="false">
-        <name>Дитячий стіл проектор для малювання з підсвічуванням Projector Painting 24 Деталі Рожевий Жираф</name>
-        <vendorCode>50900000002/4</vendorCode>
-      </offer>
       <offer id="M17796" available="true">
         <name>Набір кавово-журнальних столиків (2502) / Інтер'єрні круглі столи (4 шт)</name>
         <vendorCode>M17796</vendorCode>
@@ -2835,10 +2531,6 @@
         <name>Сірий Столик нічний Dash XBC-1-01 / Регульований столик на колесах / Комп'ютерний стіл 60х40 см</name>
         <vendorCode>M17924/2</vendorCode>
       </offer>
-      <offer id="M17924/1" available="false">
-        <name>Коричневий Столик нічний Dash XBC-1-01 / Регульований столик на колесах / Комп'ютерний стіл 60х40 см</name>
-        <vendorCode>M17924/1</vendorCode>
-      </offer>
       <offer id="M17924" available="true">
         <name>Столик нічний Dash XBC-1-01 / Регульований столик на колесах / Комп'ютерний стіл 60х40 см</name>
         <vendorCode>M17924</vendorCode>
@@ -2847,33 +2539,9 @@
         <name>Журнальний столик Dash JDL-F-04 / Прямокутний столик з полицею 60×30×52 см</name>
         <vendorCode>M17950</vendorCode>
       </offer>
-      <offer id="M17950/1" available="false">
-        <name>Білий Журнальний столик Dash JDL-F-04 / Прямокутний столик з полицею 60×30×52 см</name>
-        <vendorCode>M17950/1</vendorCode>
-      </offer>
-      <offer id="M17950/2" available="false">
-        <name>Чорний Журнальний столик Dash JDL-F-04 / Прямокутний столик з полицею 60×30×52 см</name>
-        <vendorCode>M17950/2</vendorCode>
-      </offer>
-      <offer id="M17952" available="false">
-        <name>Журнальний столик 40х80х52 см / Прямокутний столик із полицею Dash JDL-F-02</name>
-        <vendorCode>M17952</vendorCode>
-      </offer>
-      <offer id="M17917" available="false">
-        <name>Комп'ютерний стіл Dash S12 / Ігровий комп'ютерний стіл 120×60×72,5 см</name>
-        <vendorCode>M17917</vendorCode>
-      </offer>
-      <offer id="M17917/1" available="false">
-        <name>Білий Комп'ютерний стіл Dash S12 / Ігровий комп'ютерний стіл 120×60×72,5 см</name>
-        <vendorCode>M17917/1</vendorCode>
-      </offer>
       <offer id="M17951" available="true">
         <name>Журнальний столик з полицею 40×60×52 см / Двоярусний стіл Dash JDL-F-01</name>
         <vendorCode>M17951</vendorCode>
-      </offer>
-      <offer id="M17951/2" available="false">
-        <name>Чорний Журнальний столик з полицею 40×60×52 см / Двоярусний стіл Dash JDL-F-01</name>
-        <vendorCode>M17951/2</vendorCode>
       </offer>
       <offer id="M17917/3" available="false">
         <name>Сірий Комп'ютерний стіл Dash S12 / Ігровий комп'ютерний стіл 120×60×72,5 см</name>
@@ -2926,10 +2594,6 @@
       <offer id="VEN-2056" available="true">
         <name>Портативний автомобільний інвертор 1000 Вт 12–220 В / Перетворювач із цифровим дисплеєм USB-A QC та USB-C PD</name>
         <vendorCode>VEN-2056</vendorCode>
-      </offer>
-      <offer id="2051838" available="false">
-        <name>Перетворювач POWER INVERTER 2000W / Інвертор автомобільний 12V</name>
-        <vendorCode>2051838</vendorCode>
       </offer>
       <offer id="2053516" available="true">
         <name>Перетворювач POWER INVERTER 3000W / Інвертор автомобільний 12V</name>

@@ -1,6 +1,11 @@
 name: HOME PRIME — renew Prom discounts
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/prom-discount-renew.yml"
+      - "renew_prom_discounts.py"
   workflow_dispatch:
   schedule:
     # Monthly renewal; the run sets a fresh 45-calendar-day period.

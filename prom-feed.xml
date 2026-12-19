@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-19 05:18">
+<yml_catalog date="2026-12-19 14:15">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -87,7 +87,7 @@
         <name>Силіконовий кухонний набір приладдя з відерцем 12 предметів. Набір кухарів із силікону ZP-036B</name>
         <vendorCode>ZP063</vendorCode>
       </offer>
-      <offer id="1441593439" available="true">
+      <offer id="1441593439" available="false">
         <name>Відпарювач для одягу ручний 1100 Вт, парова праска Difei Handheld Garment Steamer DF-019A</name>
         <vendorCode>DF019A</vendorCode>
       </offer>
@@ -371,7 +371,7 @@
         <name>Ручний відпарювач + 2 насадки, 2400 Вт, 320 мл, BITEK BT-1285W, Білий/ Вертикальний відпарювач для одягу</name>
         <vendorCode>BT1285W</vendorCode>
       </offer>
-      <offer id="2999641784" available="true">
+      <offer id="2999641784" available="false">
         <name>Блендер ручний 18в1 з набором насадоки1500 Вт Zepline ZP- 00347 Чорний</name>
         <vendorCode>ZP00347</vendorCode>
       </offer>
@@ -435,7 +435,7 @@
         <name>Електрична аерофритюрниця BITEK BT-5395 14 л 4800 Вт із сенсорною панеллю та оглядовим вікном</name>
         <vendorCode>BT5395</vendorCode>
       </offer>
-      <offer id="3053871082" available="true">
+      <offer id="3053871082" available="false">
         <name>Електричний кухонний комбайн з чашею із нержавіючої сталі 5 літрів RAF R.7725 600W</name>
         <vendorCode>RAF7725</vendorCode>
       </offer>
@@ -975,7 +975,7 @@
         <name>Планетарний міксер тістоміс Zepline ZP-105 стаціонарний із металевою чашею 3500 Вт.</name>
         <vendorCode>ZP105</vendorCode>
       </offer>
-      <offer id="2911371432" available="true">
+      <offer id="2911371432" available="false">
         <name>М'ясорубка електрична Rainberg RB-2270, 3800 Вт, червона, 3 в 1, із соковичавницею й овочерізкою</name>
         <vendorCode>RB2270</vendorCode>
       </offer>
@@ -1111,7 +1111,7 @@
         <name>Індукційна плита BITEK BT-8017, 2000 Вт, 1 конфорка ефективна та компактна настільна електроплита для кухні</name>
         <vendorCode>BT8017</vendorCode>
       </offer>
-      <offer id="2761349337" available="true">
+      <offer id="2761349337" available="false">
         <name>Індукційна плита на 1 конфорку Rainberg RB-2279 3500 Вт портативна одна конфорка</name>
         <vendorCode>RB2279</vendorCode>
       </offer>
@@ -1883,7 +1883,7 @@
         <name>Дитячий мікроскоп зі збільшенням 100х-1200х і аксесуарами HA-148 Жовтогарячий</name>
         <vendorCode>HA148</vendorCode>
       </offer>
-      <offer id="2466708804" available="true">
+      <offer id="2466708804" available="false">
         <name>Нейлер пневматичний/Гвозабивний пістолет/пістолет для цвяхів/Ступлер пневматичний</name>
         <vendorCode>D8232112</vendorCode>
       </offer>

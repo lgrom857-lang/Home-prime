@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-19 14:15">
+<yml_catalog date="2026-12-19 19:52">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -2535,11 +2535,11 @@
         <name>Столик нічний Dash XBC-1-01 / Регульований столик на колесах / Комп'ютерний стіл 60х40 см</name>
         <vendorCode>M17924</vendorCode>
       </offer>
-      <offer id="M17950" available="true">
+      <offer id="M17950" available="false">
         <name>Журнальний столик Dash JDL-F-04 / Прямокутний столик з полицею 60×30×52 см</name>
         <vendorCode>M17950</vendorCode>
       </offer>
-      <offer id="M17951" available="true">
+      <offer id="M17951" available="false">
         <name>Журнальний столик з полицею 40×60×52 см / Двоярусний стіл Dash JDL-F-01</name>
         <vendorCode>M17951</vendorCode>
       </offer>

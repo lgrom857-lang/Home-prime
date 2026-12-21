@@ -23,7 +23,7 @@ WHITELIST = os.path.join(BASE, "whitelist_prom.csv")
 REPORT = os.path.join(BASE, "sync-report.csv")
 API_BASE = "https://my.prom.ua/api/v1"
 # Explicitly approved existing Prom cards with no external_id; never put them in import YML.
-API_STOCK_FALLBACK_PROM_IDS = {"3145947195", "3147005439"}  # ZP109A and ZP00235: existing Prom cards have no external_id; update presence by verified internal ID only.
+API_STOCK_FALLBACK_PROM_IDS = {"3145947195", "3147005439", "3233596297"}  # Existing Prom cards without external_id; update presence by verified internal ID only.
 
 def norm(v):
     return re.sub(r"[^A-ZА-ЯІЇЄҐ0-9]", "", (v or "").strip().upper())
@@ -491,6 +491,27 @@ def determine_status(product, feeds):
     Article/SKU fallback is intentionally forbidden: multiple supplier cards can
     share the same Prom SKU and must be updated independently.
     """
+    # Product 2054728 has no Prom external_id, so it must use the verified
+    # internal-ID API fallback. Opt Drop is its only approved supplier.
+    # Follow one exact recognized Opt Drop status, including a later restock.
+    # If absent, ambiguous or unknown, use the user's confirmed out-of-stock status.
+    if str(product.get("article", "")).strip() == "2054728":
+        source = "opt_drop"
+        supplier_id = (product.get("supplier_ids") or {}).get(source, "").strip()
+        values = feeds.get(source, {}).get(("id", supplier_id), []) if supplier_id else []
+        if len(values) != 1 or values[0] is None:
+            values = feeds.get(source, {}).get(("code", product.get("code", "")), [])
+        if len(values) == 1 and values[0] is not None:
+            available = bool(values[0])
+            return available, "IN_STOCK" if available else "OUT_OF_STOCK", (
+                "Supplier=opt_drop; exact product 2054728; "
+                + ("supplier confirms stock" if available else "supplier confirms no stock")
+            )
+        return False, "OUT_OF_STOCK", (
+            "Supplier=opt_drop; exact product 2054728 absent, ambiguous or has unknown status; "
+            "user confirmed Opt Drop has no stock"
+        )
+
     matches, ambiguous = [], []
     for source in FEEDS:
         supplier_id = (product.get("supplier_ids") or {}).get(source, "").strip()

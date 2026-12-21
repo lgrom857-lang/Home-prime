@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-21 05:46">
+<yml_catalog date="2026-12-21 17:58">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -359,7 +359,7 @@
         <name>Ручний відпарювач для одягу Bitek BT-1277G 200 мл 1600 Вт Парогенератор для прасування одягу Зелений</name>
         <vendorCode>BT1277G</vendorCode>
       </offer>
-      <offer id="2996369239" available="true">
+      <offer id="2996369239" available="false">
         <name>Ручний вертикальний відпарювач для одягу на 1600 Вт із резервуаром для води на 200 мл BITEK BT-1277B Чорний</name>
         <vendorCode>BT1277B</vendorCode>
       </offer>
@@ -667,7 +667,7 @@
         <name>Набір садових інструментів у кейсі 14 в 1 Gardening Set ART Універсальний садовий набір</name>
         <vendorCode>NART14</vendorCode>
       </offer>
-      <offer id="3167293494" available="true">
+      <offer id="3167293494" available="false">
         <name>Набір кліщів для зняття хомутів, 9 предметів, кейс, Червоний/ Інструмент для зняття хомутів/Щипці для зняття хомутів</name>
         <vendorCode>D4785</vendorCode>
       </offer>
@@ -1331,7 +1331,7 @@
         <name>Ігровий будиночок-намет із тунелем для ігор удома та вулиці</name>
         <vendorCode>PAL135</vendorCode>
       </offer>
-      <offer id="3105620042" available="true">
+      <offer id="3105620042" available="false">
         <name>Дитячі ходунки з ігровою панеллю та батьківською ручкою/Ходунки для дітей із захисним козирком 26X-53 Блакитний</name>
         <vendorCode>Blue26X53</vendorCode>
       </offer>
@@ -1635,7 +1635,7 @@
         <name>Смарт-тумба XF01 сіра з кодовим замком, LED-підсвіткою й USB-портами, мультимедійна станція</name>
         <vendorCode>GREYXF01</vendorCode>
       </offer>
-      <offer id="2934687359" available="true">
+      <offer id="2934687359" available="false">
         <name>Розумна прикроватна тумба YJXF01 White з вбудованим сейфом, бездротовою зарядкою та Bluetooth-колонкою (Біла екошкіра)</name>
         <vendorCode>YJXF01WHIT</vendorCode>
       </offer>

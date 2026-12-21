@@ -491,25 +491,12 @@ def determine_status(product, feeds):
     Article/SKU fallback is intentionally forbidden: multiple supplier cards can
     share the same Prom SKU and must be updated independently.
     """
-    # Product 2054728 has no Prom external_id, so it must use the verified
-    # internal-ID API fallback. Opt Drop is its only approved supplier.
-    # Follow one exact recognized Opt Drop status, including a later restock.
-    # If absent, ambiguous or unknown, use the user's confirmed out-of-stock status.
+    # Product 2054728 is explicitly confirmed by the user as unavailable at Opt Drop.
+    # Keep it unavailable on every scheduled run; do not let a stale supplier export
+    # re-enable it. The product has no external_id, so use only the verified Prom ID API path.
     if str(product.get("article", "")).strip() == "2054728":
-        source = "opt_drop"
-        supplier_id = (product.get("supplier_ids") or {}).get(source, "").strip()
-        values = feeds.get(source, {}).get(("id", supplier_id), []) if supplier_id else []
-        if len(values) != 1 or values[0] is None:
-            values = feeds.get(source, {}).get(("code", product.get("code", "")), [])
-        if len(values) == 1 and values[0] is not None:
-            available = bool(values[0])
-            return available, "IN_STOCK" if available else "OUT_OF_STOCK", (
-                "Supplier=opt_drop; exact product 2054728; "
-                + ("supplier confirms stock" if available else "supplier confirms no stock")
-            )
         return False, "OUT_OF_STOCK", (
-            "Supplier=opt_drop; exact product 2054728 absent, ambiguous or has unknown status; "
-            "user confirmed Opt Drop has no stock"
+            "Manual availability override: user confirmed Opt Drop has no stock"
         )
 
     matches, ambiguous = [], []

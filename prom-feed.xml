@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-22 02:11">
+<yml_catalog date="2026-12-22 11:41">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -1687,7 +1687,7 @@
         <name>Електрична праска для одягу SOKANY SK-11045 з керамічною підошвою 1600 Вт, паровий удар</name>
         <vendorCode>SK11045</vendorCode>
       </offer>
-      <offer id="2831657432" available="true">
+      <offer id="2831657432" available="false">
         <name>Мініпроєктор Magcubic HY300 Android 12 720P 4K UHD Wi-Fi 6 Bluetooth 5.0, портативний домашній проєктор</name>
         <vendorCode>BLK300</vendorCode>
       </offer>

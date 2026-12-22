@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-22 11:41">
+<yml_catalog date="2026-12-22 19:23">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -1323,7 +1323,7 @@
         <name>Всюдихід-амфібія на радіокеруванні «Три Вірші», 15 км/год, зелений/Амфібія 3в1/радіокерована іграшка</name>
         <vendorCode>BL331</vendorCode>
       </offer>
-      <offer id="3011682184" available="true">
+      <offer id="3011682184" available="false">
         <name>Дитяче м'яке крісло-сидіння з дугою "Червоний Міккі" X-636, ігровий центр для немовлят</name>
         <vendorCode>X636RDMICKEY</vendorCode>
       </offer>
@@ -2542,10 +2542,6 @@
       <offer id="M17951" available="false">
         <name>Журнальний столик з полицею 40×60×52 см / Двоярусний стіл Dash JDL-F-01</name>
         <vendorCode>M17951</vendorCode>
-      </offer>
-      <offer id="M17917/3" available="false">
-        <name>Сірий Комп'ютерний стіл Dash S12 / Ігровий комп'ютерний стіл 120×60×72,5 см</name>
-        <vendorCode>M17917/3</vendorCode>
       </offer>
       <offer id="Jam3091" available="true">
         <name>Підвісна електросушарка для одягу Portable Drying Machine SH-005 з чохлом  / Портативна сушарка для білизни з таймером</name>

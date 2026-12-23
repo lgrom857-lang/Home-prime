@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-23 11:32">
+<yml_catalog date="2026-12-23 19:02">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -923,7 +923,7 @@
         <name>Акумуляторний секатор у кейсі + 2 акумулятори 21 В, Crafting Tools / Електричні садові ножиці</name>
         <vendorCode>CRT21</vendorCode>
       </offer>
-      <offer id="3048990124" available="true">
+      <offer id="3048990124" available="false">
         <name>Електричний апарат для приготування попкорну без олії RAF R.9004 1200W</name>
         <vendorCode>RAF9004</vendorCode>
       </offer>
@@ -1191,7 +1191,7 @@
         <name>Дитячий термокилимок двосторонній 180х150 см, Жираф і дорога/Ігровий килимок дитячий</name>
         <vendorCode>TERM180150</vendorCode>
       </offer>
-      <offer id="2789776548" available="true">
+      <offer id="2789776548" available="false">
         <name>Дитячий світловий меч обертовий 7 кольорів — іграшка, подарунок, світловий меч</name>
         <vendorCode>FLS77</vendorCode>
       </offer>
@@ -1283,7 +1283,7 @@
         <name>Дитячий манеж із сітчастими стінками, баскетбольним кільцем і воротами KP-82 180х120х62см</name>
         <vendorCode>KP82</vendorCode>
       </offer>
-      <offer id="2906055150" available="true">
+      <offer id="2906055150" available="false">
         <name>Ігровий автомат Курча дитячий інтерактивний для лову іграшок із музикою Дитячий ігровий автомат із краном і іграшками</name>
         <vendorCode>US9019</vendorCode>
       </offer>
@@ -1347,7 +1347,7 @@
         <name>Дитяча електронна гойдалка X-645 рожева автоматична заколисуюча гойдалка для новонароджених з мелодіями та іграшками</name>
         <vendorCode>Х645</vendorCode>
       </offer>
-      <offer id="3010530907" available="true">
+      <offer id="3010530907" available="false">
         <name>Дитяча парта зі стільцем регульована по висоті з нахилом стільниці, лампою, підставкою для книги та шухлядою X-390</name>
         <vendorCode>X390</vendorCode>
       </offer>
@@ -1591,7 +1591,7 @@
         <name>Стілець-шезлонг складаний/ Крісло для відпочинку на природі/Сстал для риболовлі з чохлом</name>
         <vendorCode>RD3503</vendorCode>
       </offer>
-      <offer id="2934599615" available="true">
+      <offer id="2934599615" available="false">
         <name>Розумна приліжкова тумба SZXF01 з Bluetooth-колонкою, USB і сенсорною підсвіткою, 2 шухляди, МДФ/екошкіра, сіра</name>
         <vendorCode>GREXF01</vendorCode>
       </offer>

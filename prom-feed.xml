@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-24 11:32">
+<yml_catalog date="2026-12-24 18:48">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -1811,7 +1811,7 @@
         <name>Зволожувач повітря портативний Kinscoter Guardian Wolf SH-L162 аромадифузор електричний 650 мл White</name>
         <vendorCode>SHL162</vendorCode>
       </offer>
-      <offer id="2141634068" available="true">
+      <offer id="2141634068" available="false">
         <name>Полиця для ванної кімнати на присоску Organizer for wall</name>
         <vendorCode>OFW85</vendorCode>
       </offer>

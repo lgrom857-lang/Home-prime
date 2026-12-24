@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-24 00:26">
+<yml_catalog date="2026-12-24 11:32">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -851,7 +851,7 @@
         <name>Електрична кексниця з поворотом 180° та антипригарним покриттям RAF 500 1800W</name>
         <vendorCode>RAF500</vendorCode>
       </offer>
-      <offer id="2242096405" available="true">
+      <offer id="2242096405" available="false">
         <name>Електрошашколичниця шашличниця електромангал на 6 шампурів із неіржавкої сталі Crownberg CB-7416 Grey 1000W</name>
         <vendorCode>CBB7416</vendorCode>
       </offer>
@@ -1219,7 +1219,7 @@
         <name>Дитяче крісло-гойдалка 68110-1 X-642 з вібрацією та дугою з іграшками, Синій</name>
         <vendorCode>X642</vendorCode>
       </offer>
-      <offer id="3099646266" available="true">
+      <offer id="3099646266" available="false">
         <name>Баскетбольне кільце з електронним табло/Бузковий набір для баскетболу М'яч і Щит із кільцем зі звуковими ефектами</name>
         <vendorCode>201NF</vendorCode>
       </offer>

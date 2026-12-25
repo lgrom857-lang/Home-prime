@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-25 15:46">
+<yml_catalog date="2026-12-25 18:01">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -2475,10 +2475,6 @@
         <name>Комплект інтер'єрних столиків 50/70 см / Журанальний столик 2в1 Чорний Мармур</name>
         <vendorCode>5094887</vendorCode>
       </offer>
-      <offer id="2055722" available="false">
-        <name>Столик інтер'єрний мобільний YM088 / Стіл приліжковий з кишенею / Пересувний столик приставний</name>
-        <vendorCode>2055722</vendorCode>
-      </offer>
       <offer id="2055720" available="true">
         <name>Столик інтер'єрний журнальний в стилі лофт E5339 / Столик для дому, офісу / Журнальний стіл</name>
         <vendorCode>2055720</vendorCode>
@@ -2530,14 +2526,6 @@
       <offer id="M17924" available="true">
         <name>Столик нічний Dash XBC-1-01 / Регульований столик на колесах / Комп'ютерний стіл 60х40 см</name>
         <vendorCode>M17924</vendorCode>
-      </offer>
-      <offer id="M17950" available="false">
-        <name>Журнальний столик Dash JDL-F-04 / Прямокутний столик з полицею 60×30×52 см</name>
-        <vendorCode>M17950</vendorCode>
-      </offer>
-      <offer id="M17951" available="false">
-        <name>Журнальний столик з полицею 40×60×52 см / Двоярусний стіл Dash JDL-F-01</name>
-        <vendorCode>M17951</vendorCode>
       </offer>
       <offer id="Jam3091" available="true">
         <name>Підвісна електросушарка для одягу Portable Drying Machine SH-005 з чохлом  / Портативна сушарка для білизни з таймером</name>

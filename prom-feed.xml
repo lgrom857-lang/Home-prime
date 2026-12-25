@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-24 18:48">
+<yml_catalog date="2026-12-25 00:18">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -1983,7 +1983,7 @@
         <name>Мультипіч аерофритюрниця SOKANY SK-10008 10 л (2х5 л) 2400 Вт</name>
         <vendorCode>flSK-10008</vendorCode>
       </offer>
-      <offer id="225СВ-5543" available="true">
+      <offer id="225СВ-5543" available="false">
         <name>Аерофритюрниця Crownberg CB 5543 1500Вт 4л (мультипіч, аерогриль)</name>
         <vendorCode>225СВ-5543</vendorCode>
       </offer>
@@ -2102,10 +2102,6 @@
       <offer id="TK274" available="true">
         <name>Двокамерна аерофритюрниця T.K. Line TK00274 5000Вт+3500Вт / Аерогриль з сенсорнм керуванням Sync та Dual Cook 10л+8л</name>
         <vendorCode>TK274</vendorCode>
-      </offer>
-      <offer id="TK273" available="true">
-        <name>Аерофрітюрниця T.K.Line TK00273 12 л з Wi-Fi та керуванням через Tuya Smart</name>
-        <vendorCode>TK273</vendorCode>
       </offer>
       <offer id="TK00268" available="true">
         <name>Аерофритниця TKLine TK00268 / Аерогриль 8 л 3400 Вт 10 програм</name>
@@ -2263,7 +2259,7 @@
         <name>Лазерний рівень нівелір для стяжки підлоги HILDA 4D 16 ліній 360 ° градусів самовирівнюється Зелений промінь + пульт + акумулятор</name>
         <vendorCode>М16213</vendorCode>
       </offer>
-      <offer id="VEN0345" available="true">
+      <offer id="VEN0345" available="false">
         <name>Дитячий боксерський набір на стійці (груша підлогова з рукавичками для дітей)</name>
         <vendorCode>VEN0345</vendorCode>
       </offer>
@@ -2479,7 +2475,7 @@
         <name>Комплект інтер'єрних столиків 50/70 см / Журанальний столик 2в1 Чорний Мармур</name>
         <vendorCode>5094887</vendorCode>
       </offer>
-      <offer id="2055722" available="true">
+      <offer id="2055722" available="false">
         <name>Столик інтер'єрний мобільний YM088 / Стіл приліжковий з кишенею / Пересувний столик приставний</name>
         <vendorCode>2055722</vendorCode>
       </offer>

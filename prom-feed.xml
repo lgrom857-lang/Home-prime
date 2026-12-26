@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-26 05:58">
+<yml_catalog date="2026-12-26 14:57">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -1183,7 +1183,7 @@
         <name>Розвивальний килимок Кролик 3в1 з м'якими бортиками та подушкою 102х110 см Сірий</name>
         <vendorCode>MP31465913</vendorCode>
       </offer>
-      <offer id="2906144373" available="true">
+      <offer id="2906144373" available="false">
         <name>Інтерактивна іграшка Пінгвін 33х29х26 см з мініпризами від USB і батарейок для дітей від 3 років</name>
         <vendorCode>US9018</vendorCode>
       </offer>
@@ -1291,7 +1291,7 @@
         <name>Дитяча машина-толокар S-628 "Retro Style" з LED-підсвічуванням, музичним кермом та багажником (Бежевий)</name>
         <vendorCode>S628</vendorCode>
       </offer>
-      <offer id="2889989546" available="true">
+      <offer id="2889989546" available="false">
         <name>Робот-собака Stunt Robot Dog H29-1 на радіокеруванні з LED-підсвіткою й 8 колесами Mecanum</name>
         <vendorCode>H291</vendorCode>
       </offer>
@@ -1531,7 +1531,7 @@
         <name>Вертикальний пилосос RAF R8708O компактний пилосос 600 Вт із фільтром HEPA</name>
         <vendorCode>R8708O</vendorCode>
       </offer>
-      <offer id="3154048555" available="true">
+      <offer id="3154048555" available="false">
         <name>Стіл для ноутбука та планшета, 60×40×30 см, Світле дерево / Розкладний столик для дому/ Портативний стіл для ноутбука</name>
         <vendorCode>LY1205</vendorCode>
       </offer>

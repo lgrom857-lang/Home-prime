@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-28 06:42">
+<yml_catalog date="2026-12-28 19:06">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -903,7 +903,7 @@
         <name>Набір кухонного посуду з гранітним антипригарним покриттям на 9 предметів Bellmax Cookware Set BM-132 RED</name>
         <vendorCode>BM132</vendorCode>
       </offer>
-      <offer id="2949072431" available="true">
+      <offer id="2949072431" available="false">
         <name>Електрогриль RAF R.2684 контактний притискний терморегулятор 2000W</name>
         <vendorCode>RAFR2684</vendorCode>
       </offer>
@@ -1295,7 +1295,7 @@
         <name>Робот-собака Stunt Robot Dog H29-1 на радіокеруванні з LED-підсвіткою й 8 колесами Mecanum</name>
         <vendorCode>H291</vendorCode>
       </offer>
-      <offer id="2436438174" available="true">
+      <offer id="2436438174" available="false">
         <name>Танцювальний килимок usb для ПК комп'ютера PC Dance mat Dance Pad покращений з CD</name>
         <vendorCode>PC30308</vendorCode>
       </offer>
@@ -1867,7 +1867,7 @@
         <name>Міксер стаціонарний Sokany SK-6620 Stand Mixer 250W</name>
         <vendorCode>SK6620</vendorCode>
       </offer>
-      <offer id="2343140522" available="true">
+      <offer id="2343140522" available="false">
         <name>Щипці гофре для волосся Sokany SK-1906 професійні прасок плоский з індикатором роботи 40 Вт Чорний</name>
         <vendorCode>SK1906</vendorCode>
       </offer>

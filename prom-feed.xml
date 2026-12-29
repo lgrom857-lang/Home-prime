@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-29 03:00">
+<yml_catalog date="2026-12-29 12:37">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -1615,7 +1615,7 @@
         <name>Пилосос Rainberg RB-651 2500W контейнерний циклонного типу</name>
         <vendorCode>NRB651</vendorCode>
       </offer>
-      <offer id="3102984432" available="true">
+      <offer id="3102984432" available="false">
         <name>Комп'ютерний столик на коліщатках/Приліжковий стіл із регульованою висотою 60x40 см/Приставний столик з 1 полицею Чорний</name>
         <vendorCode>BlackJDLC001</vendorCode>
       </offer>
@@ -1819,7 +1819,7 @@
         <name>Змія на керуванні від бавовни в долоні розмір 38,5 см TT8004</name>
         <vendorCode>TT8004</vendorCode>
       </offer>
-      <offer id="2177624765" available="true">
+      <offer id="2177624765" available="false">
         <name>Міксер ручний Rainberg RB-2217 5 швидкостей 500W</name>
         <vendorCode>RB2217</vendorCode>
       </offer>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-28 19:06">
+<yml_catalog date="2026-12-29 03:00">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -2259,7 +2259,7 @@
         <name>Лазерний рівень нівелір для стяжки підлоги HILDA 4D 16 ліній 360 ° градусів самовирівнюється Зелений промінь + пульт + акумулятор</name>
         <vendorCode>М16213</vendorCode>
       </offer>
-      <offer id="VEN0345" available="true">
+      <offer id="VEN0345" available="false">
         <name>Дитячий боксерський набір на стійці (груша підлогова з рукавичками для дітей)</name>
         <vendorCode>VEN0345</vendorCode>
       </offer>
@@ -2455,7 +2455,7 @@
         <name>Стіл складаний туристичний 116х58х43см Коричневий / Стіл для пікніка, кемпінгу з чохлом</name>
         <vendorCode>G10216</vendorCode>
       </offer>
-      <offer id="2055759" available="true">
+      <offer id="2055759" available="false">
         <name>Столик для ноутбука / Комп'ютерний стіл з регулюванням</name>
         <vendorCode>2055759</vendorCode>
       </offer>
@@ -2547,7 +2547,7 @@
         <name>Складна портативна сушарка для одягу / Портативна сушарка з функцією стерилізації / Складна електрична сушарка UV</name>
         <vendorCode>24438505</vendorCode>
       </offer>
-      <offer id="KC2000D" available="true">
+      <offer id="KC2000D" available="false">
         <name>Перетворювач інвертора OLSACE 2000W 12-220V Power Inverter Автомобільний перетворювач</name>
         <vendorCode>KC2000D</vendorCode>
       </offer>

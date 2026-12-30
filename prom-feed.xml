@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-30 06:36">
+<yml_catalog date="2026-12-30 16:10">
   <shop>
     <name>HOME PRIME — stock-only sync</name>
     <currencies>
@@ -171,7 +171,7 @@
         <name>Електром'ясорубка із соковичавницею Rainberg RB-674 3000W</name>
         <vendorCode>NRB674</vendorCode>
       </offer>
-      <offer id="1664147855" available="true">
+      <offer id="1664147855" available="false">
         <name>Електром'ясорубка із соковичавницею Rainberg RB 672 3000 Вт Електрична м'ясорубка з насадками для ковбаси</name>
         <vendorCode>NRB672</vendorCode>
       </offer>
@@ -1623,7 +1623,7 @@
         <name>Бездротовий портативний повітровід подвійного призначення з повітродувкою Machine for cleaning 2 акумулятори</name>
         <vendorCode>NNML22</vendorCode>
       </offer>
-      <offer id="3102802011" available="true">
+      <offer id="3102802011" available="false">
         <name>Садовий світильник SSP-02 Комплект 4 шт. / Ліхтар на сонячній панелі, акумуляторі / Комплект автоматичних ліхтарів для саду</name>
         <vendorCode>SSP02</vendorCode>
       </offer>
